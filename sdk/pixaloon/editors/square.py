@@ -3,7 +3,7 @@ from pixaloon.selection import Selection
 from pixaloon.intlisteditor import IntListEditor
 from pixaloon.intarrayeditor import IntArrayListEditor
 from pixaloon.editors.base import BaseEditor
-from pixaloon.widgets import GameTypesSelector, TileSelector
+from pixaloon.widgets import GameTypesSelector, BoolCombo, BlendmodeSelector
 
 
 class NoGoZoneEditor(BaseEditor):
@@ -43,71 +43,23 @@ class WallsEditor(BaseEditor):
         self.polygon.set_values(values)
 
 
-class PlaceHolderEditor(BaseEditor):
-    def __init__(self, parent=None):
-        super().__init__(parent)
-        self.polygon = IntArrayListEditor(resizable=True)
-        self.polygon.values_changed.connect(self.values_changed)
-        self.color = QtWidgets.QLineEdit()
-        self.color.returnPressed.connect(self.values_changed)
-        self.tile = TileSelector()
-        self.tile.edited.connect(self.values_changed)
-        self.rect = IntListEditor()
-        self.rect.values_changed.connect(self.values_changed)
-        self.add_row('Color', self.color)
-        self.add_row('Tile', self.tile)
-        self.add_row('rect', self.rect)
-        self.add_row('Polygon', self.polygon)
-
-    def values_changed(self, *_):
-        selection = self.document.selection
-        if selection.tool != Selection.BGPH or selection.data is None:
-            return
-        if not self.document:
-            return
-        try:
-            color = [int(v) for v in self.color.text().strip('[]()').split(',')]
-        except ValueError:
-            QtWidgets.QMessageBox.critical(self, 'Invalid color, please write tuple')
-            return
-        phs = self.document.data['edit_data']['background_placeholders']
-        placeholder = phs[selection.data]
-        placeholder['color'] = color
-        placeholder['tile'] = self.tile.tile()
-        self.document.edited.emit()
-
-    def selection_changed(self):
-        selection = self.document.selection
-        if selection.tool != Selection.BGPH or selection.data is None:
-            return self.polygon.clear()
-        phs = self.document.data['edit_data']['background_placeholders']
-        placeholder = phs[selection.data]
-
-        self.block_signals(True)
-        self.rect.setEnabled(placeholder['type'] == 'rect')
-        self.polygon.setEnabled(placeholder['type'] != 'rect')
-        if placeholder['type'] == 'rect':
-            self.polygon.clear()
-            self.rect.set_values(placeholder['data'])
-        else:
-            self.rect.clear()
-            self.polygon.set_values(placeholder['data'])
-        self.tile.set_tile(placeholder['tile'])
-        self.color.setText(str(placeholder['color']))
-        self.block_signals(False)
-
-
 class ShadowEditor(BaseEditor):
     def __init__(self, parent=None):
         super().__init__(parent)
         self.gametypes = GameTypesSelector()
         self.gametypes.edited.connect(self.values_changed)
+        self.overlay = BoolCombo()
+        self.overlay.currentIndexChanged.connect(self.values_changed)
+        self.blendmode = BlendmodeSelector()
+        self.blendmode.currentIndexChanged.connect(self.values_changed)
         self.polygon = IntArrayListEditor(resizable=True)
         self.polygon.values_changed.connect(self.values_changed)
         self.color = QtWidgets.QLineEdit()
         self.color.returnPressed.connect(self.values_changed)
         self.add_row('Game types', self.gametypes)
+        self.add_row('Overlay', self.overlay)
         self.add_row('Color', self.color)
+        self.add_row('Blend mode', self.blendmode)
         self.add_row('Polygon', self.polygon)
 
     def values_changed(self, *_):
@@ -126,6 +78,8 @@ class ShadowEditor(BaseEditor):
         data = self.document.data['shadow_zones'][self.document.selection.data]
         data['color'] = color
         data['gametypes'] = self.gametypes.game_types()
+        data['blendmode'] = self.blendmode.blendmode()
+        data['overlay'] = self.overlay.state()
         self.document.edited.emit()
 
     def selection_changed(self):
@@ -137,6 +91,8 @@ class ShadowEditor(BaseEditor):
         self.block_signals(True)
         self.gametypes.set_game_types(data['gametypes'])
         self.polygon.set_values(data['polygon'])
+        self.blendmode.set_blendmode(data['blendmode'])
+        self.overlay.set_state(data['overlay'])
         self.color.setText(str(data['color']))
         self.block_signals(False)
 
@@ -164,28 +120,29 @@ class StairEditor(BaseEditor):
         self.inclination.setRange(-1, 1)
         self.inclination.valueChanged.connect(self.values_changed)
 
-        self.rect = IntListEditor()
-        self.rect.values_changed.connect(self.values_changed)
+        self.polygon = IntArrayListEditor(resizable=True)
+        self.polygon.values_changed.connect(self.values_changed)
+
 
         self.add_row('Inclination', self.inclination)
-        self.add_row('Rect', self.rect)
+        self.add_row('Polygon', self.polygon)
 
     def selection_changed(self):
         selection = self.document.selection
         if selection.tool != Selection.STAIR or selection.data is None:
-            return self.rect.clear()
+            return self.polygon.clear()
 
         self.block_signals(True)
         index = self.document.selection.data
         stair = self.document.data['stairs'][index]
         self.inclination.setValue(stair['inclination'])
-        self.rect.set_values(stair['zone'])
+        self.polygon.set_values(stair['polygon'])
         self.block_signals(False)
 
     def values_changed(self, *_):
         index = self.document.selection.data
         stair = self.document.data['stairs'][index]
         stair.update({
-            'zone': self.rect.values(),
+            'polygon': self.polygon.values(),
             'inclination': self.inclination.value()})
         self.document.edited.emit()

@@ -11,7 +11,7 @@ from pixoleros.dopesheet import DopeSheet
 from pixoleros.io import get_icon, serialize_document, export_anim_data
 from pixoleros.imgutils import switch_colors, build_sprite_sheet
 from pixoleros.library import LibraryTableView
-from pixoleros.model import Document
+from pixoleros.model import Document, conform_data
 from pixoleros.navigator import Navigator
 from pixoleros.palette import Palettes
 from pixoleros.viewport import ViewportMapper, zoom
@@ -84,6 +84,7 @@ class Pixoleros(QtWidgets.QMainWindow):
             QtCore.Qt.BottomRightCorner,
             QtCore.Qt.RightDockWidgetArea)
 
+        set_shortcut('DEL', self, self.delete)
         set_shortcut('RIGHT', self, self.next)
         set_shortcut('LEFT', self, self.prev)
         set_shortcut('F', self, self.focus)
@@ -190,6 +191,7 @@ class Pixoleros(QtWidgets.QMainWindow):
         dialog.exec()
 
     def delete(self):
+        print("delete", self.current_document)
         if not (document := self.current_document):
             return
         self.library.model().layoutAboutToBeChanged.emit()
@@ -250,20 +252,21 @@ class Pixoleros(QtWidgets.QMainWindow):
         directory = os.path.expanduser(os.path.expanduser('~'))
         if self.current_document and self.current_document.filepath:
             directory = os.path.dirname(self.current_document.filepath)
-        filepath, _ = QtWidgets.QFileDialog.getOpenFileName(
+        filepaths, _ = QtWidgets.QFileDialog.getOpenFileNames(
             parent=self,
             caption='Open file',
             dir=directory,
             filter='Pixo file (*.pixo)')
-        if not filepath:
+        if not filepaths:
             return
-        self.open_filepath(filepath)
+        for filepath in filepaths:
+            self.open_filepath(filepath)
         self.focus()
 
     def open_filepath(self, filepath):
         with open(filepath, 'rb') as f:
             data = msgpack.load(f)
-
+        conform_data(data)
         document = Document.load(data)
         document.filepath = filepath
         self.add_document(document, filepath)

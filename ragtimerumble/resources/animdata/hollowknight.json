@@ -1,0 +1,291 @@
+{
+  "name": "hollowknight",
+  "type": "playable",
+  "framesize": [
+    64,
+    64
+  ],
+  "center": [
+    32,
+    56
+  ],
+  "box": [
+    -10,
+    -8,
+    20,
+    10
+  ],
+  "hitbox": [
+    -10,
+    -40,
+    20,
+    40
+  ],
+  "palettes": [
+    {
+      "name": "cape",
+      "origins": [
+        [
+          23,
+          42,
+          100
+        ]
+      ],
+      "palettes": [
+        [
+          [
+            78,
+            37,
+            100
+          ]
+        ],
+        [
+          [
+            40,
+            88,
+            100
+          ]
+        ],
+        [
+          [
+            4,
+            100,
+            35
+          ]
+        ],
+        [
+          [
+            54,
+            54,
+            12
+          ]
+        ]
+      ]
+    }
+  ],
+  "animations": {
+    "affraid": {
+      "exposures": [],
+      "startframe": 0
+    },
+    "asleep": {
+      "exposures": [],
+      "startframe": 0
+    },
+    "bet": {
+      "exposures": [
+        6
+      ],
+      "startframe": 0
+    },
+    "balcony": {
+      "exposures": [
+        6
+      ],
+      "startframe": 1
+    },
+    "call": {
+      "exposures": [
+        14,
+        16,
+        16
+      ],
+      "startframe": 2
+    },
+    "coma": {
+      "exposures": [
+        6
+      ],
+      "startframe": 5
+    },
+    "death": {
+      "exposures": [
+        2,
+        3,
+        3,
+        3,
+        4,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        29
+      ],
+      "startframe": 6
+    },
+    "defeat": {
+      "exposures": [
+        6
+      ],
+      "startframe": 19
+    },
+    "drink": {
+      "exposures": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "startframe": 20
+    },
+    "hands-up": {
+      "exposures": [],
+      "startframe": 38
+    },
+    "gunshot": {
+      "exposures": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        6,
+        6,
+        6
+      ],
+      "startframe": 38
+    },
+    "idle": {
+      "exposures": [
+        17,
+        18,
+        20
+      ],
+      "startframe": 51
+    },
+    "order": {
+      "exposures": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "startframe": 54
+    },
+    "poker": {
+      "exposures": [
+        12
+      ],
+      "startframe": 66
+    },
+    "smoke": {
+      "exposures": [
+        36,
+        13,
+        13,
+        23,
+        15,
+        14
+      ],
+      "startframe": 67
+    },
+    "suspicious": {
+      "exposures": [
+        6
+      ],
+      "startframe": 73
+    },
+    "startup": {
+      "exposures": [
+        12
+      ],
+      "startframe": 74
+    },
+    "vomit": {
+      "exposures": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "startframe": 75
+    },
+    "victory": {
+      "exposures": [
+        13,
+        11,
+        10,
+        12,
+        9,
+        9
+      ],
+      "startframe": 95
+    },
+    "walk": {
+      "exposures": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "startframe": 101
+    },
+    "walk-back": {
+      "exposures": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "startframe": 106
+    }
+  },
+  "names": [
+    "Sad Knight",
+    "Steeple Marble",
+    "Hornet Bro",
+    "Weak Player",
+    "Hollow Knight",
+    "Random Guy",
+    "Mani Brouyere"
+  ],
+  "filepath": "resources/skins/hollowknight.png"
+}

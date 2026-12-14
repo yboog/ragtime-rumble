@@ -11,9 +11,9 @@ from pixaloon.editors.npc import NPCEditor
 from pixaloon.editors.path import PathEditor
 from pixaloon.editors.popspot import PopspotEditor
 from pixaloon.editors.prop import PropEditor
+from pixaloon.editors.placeholder import PlaceHolderEditor
 from pixaloon.editors.square import (
-    NoGoZoneEditor, WallsEditor, FenceEditor, StairEditor, ShadowEditor,
-    PlaceHolderEditor)
+    NoGoZoneEditor, WallsEditor, FenceEditor, StairEditor, ShadowEditor)
 from pixaloon.editors.target import TargetEditor
 
 

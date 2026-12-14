@@ -1,0 +1,1983 @@
+{
+  "character_number": 20,
+  "name": "No name",
+  "musics": [
+    "resources/sounds/Hollow Knight Ambience - Main Menu Theme.ogg"
+  ],
+  "ambiance": "resources/sounds/cricket on a summer night Cricket sound effects Copyright Free Nature sounds.ogg",
+  "paths": [],
+  "edit_data": {
+    "background_placeholders": [
+      {
+        "type": "rect",
+        "data": [
+          -5,
+          -7,
+          662,
+          376
+        ],
+        "tile": "ground.png",
+        "color": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      {
+        "type": "rect",
+        "data": [
+          0,
+          0,
+          640,
+          360
+        ],
+        "tile": null,
+        "color": [
+          10,
+          15,
+          25,
+          240
+        ]
+      },
+      {
+        "type": "polygon",
+        "data": [
+          [
+            357,
+            104
+          ],
+          [
+            304,
+            108
+          ],
+          [
+            245,
+            98
+          ],
+          [
+            167,
+            112
+          ],
+          [
+            147,
+            138
+          ],
+          [
+            169,
+            169
+          ],
+          [
+            188,
+            185
+          ],
+          [
+            169,
+            206
+          ],
+          [
+            150,
+            241
+          ],
+          [
+            159,
+            277
+          ],
+          [
+            213,
+            302
+          ],
+          [
+            263,
+            294
+          ],
+          [
+            284,
+            272
+          ],
+          [
+            319,
+            267
+          ],
+          [
+            370,
+            272
+          ],
+          [
+            410,
+            287
+          ],
+          [
+            484,
+            273
+          ],
+          [
+            497,
+            238
+          ],
+          [
+            493,
+            200
+          ],
+          [
+            472,
+            179
+          ],
+          [
+            465,
+            151
+          ],
+          [
+            483,
+            133
+          ],
+          [
+            489,
+            110
+          ],
+          [
+            458,
+            90
+          ],
+          [
+            384,
+            76
+          ]
+        ],
+        "tile": null,
+        "color": [
+          255,
+          200,
+          0,
+          15
+        ]
+      },
+      {
+        "type": "polygon",
+        "data": [
+          [
+            203,
+            121
+          ],
+          [
+            185,
+            140
+          ],
+          [
+            202,
+            160
+          ],
+          [
+            242,
+            160
+          ],
+          [
+            239,
+            133
+          ],
+          [
+            217,
+            116
+          ]
+        ],
+        "tile": null,
+        "color": [
+          255,
+          255,
+          0,
+          30
+        ]
+      },
+      {
+        "type": "polygon",
+        "data": [
+          [
+            215,
+            218
+          ],
+          [
+            189,
+            229
+          ],
+          [
+            180,
+            259
+          ],
+          [
+            220,
+            271
+          ],
+          [
+            242,
+            241
+          ]
+        ],
+        "tile": null,
+        "color": [
+          255,
+          255,
+          0,
+          30
+        ]
+      },
+      {
+        "type": "polygon",
+        "data": [
+          [
+            451,
+            217
+          ],
+          [
+            413,
+            204
+          ],
+          [
+            380,
+            231
+          ],
+          [
+            417,
+            255
+          ],
+          [
+            479,
+            240
+          ]
+        ],
+        "tile": null,
+        "color": [
+          255,
+          255,
+          0,
+          30
+        ]
+      },
+      {
+        "type": "polygon",
+        "data": [
+          [
+            426,
+            133
+          ],
+          [
+            460,
+            123
+          ],
+          [
+            439,
+            101
+          ],
+          [
+            396,
+            99
+          ],
+          [
+            393,
+            133
+          ]
+        ],
+        "tile": null,
+        "color": [
+          255,
+          255,
+          0,
+          30
+        ]
+      },
+      {
+        "type": "polygon",
+        "data": [
+          [
+            299,
+            60
+          ],
+          [
+            197,
+            64
+          ],
+          [
+            131,
+            90
+          ],
+          [
+            103,
+            141
+          ],
+          [
+            104,
+            222
+          ],
+          [
+            133,
+            284
+          ],
+          [
+            177,
+            313
+          ],
+          [
+            263,
+            329
+          ],
+          [
+            387,
+            321
+          ],
+          [
+            512,
+            307
+          ],
+          [
+            547,
+            217
+          ],
+          [
+            532,
+            91
+          ],
+          [
+            454,
+            40
+          ],
+          [
+            306,
+            60
+          ]
+        ],
+        "tile": null,
+        "color": [
+          255,
+          255,
+          0,
+          10
+        ]
+      },
+      {
+        "type": "item",
+        "data": [
+          200,
+          127
+        ],
+        "image": "fire-1.png"
+      },
+      {
+        "type": "item",
+        "data": [
+          405,
+          105
+        ],
+        "image": "fire-1.png"
+      },
+      {
+        "type": "item",
+        "data": [
+          408,
+          218
+        ],
+        "image": "fire-1.png"
+      },
+      {
+        "type": "item",
+        "data": [
+          196,
+          233
+        ],
+        "image": "fire-1.png"
+      },
+      {
+        "type": "rect",
+        "data": [
+          1,
+          322,
+          188,
+          41
+        ],
+        "tile": null,
+        "color": [
+          0,
+          0,
+          0,
+          255
+        ]
+      }
+    ]
+  },
+  "shadow_zones": [
+    {
+      "color": [
+        10,
+        10,
+        30,
+        255
+      ],
+      "polygon": [
+        [
+          275,
+          60
+        ],
+        [
+          192,
+          64
+        ],
+        [
+          133,
+          89
+        ],
+        [
+          101,
+          141
+        ],
+        [
+          104,
+          219
+        ],
+        [
+          135,
+          286
+        ],
+        [
+          175,
+          312
+        ],
+        [
+          265,
+          328
+        ],
+        [
+          390,
+          321
+        ],
+        [
+          513,
+          306
+        ],
+        [
+          548,
+          216
+        ],
+        [
+          531,
+          91
+        ],
+        [
+          452,
+          39
+        ],
+        [
+          305,
+          60
+        ],
+        [
+          275,
+          60
+        ],
+        [
+          275,
+          -35
+        ],
+        [
+          648,
+          -5
+        ],
+        [
+          647,
+          361
+        ],
+        [
+          -11,
+          370
+        ],
+        [
+          -29,
+          -29
+        ],
+        [
+          275,
+          -35
+        ]
+      ],
+      "blendmode": "rgba_mult",
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "overlay": true
+    },
+    {
+      "color": [
+        10,
+        10,
+        30,
+        150
+      ],
+      "polygon": [
+        [
+          246,
+          98
+        ],
+        [
+          166,
+          112
+        ],
+        [
+          147,
+          138
+        ],
+        [
+          170,
+          171
+        ],
+        [
+          188,
+          182
+        ],
+        [
+          172,
+          200
+        ],
+        [
+          148,
+          239
+        ],
+        [
+          159,
+          275
+        ],
+        [
+          214,
+          302
+        ],
+        [
+          267,
+          295
+        ],
+        [
+          282,
+          273
+        ],
+        [
+          311,
+          266
+        ],
+        [
+          371,
+          273
+        ],
+        [
+          415,
+          288
+        ],
+        [
+          486,
+          273
+        ],
+        [
+          496,
+          239
+        ],
+        [
+          491,
+          197
+        ],
+        [
+          471,
+          176
+        ],
+        [
+          466,
+          147
+        ],
+        [
+          482,
+          131
+        ],
+        [
+          486,
+          107
+        ],
+        [
+          462,
+          90
+        ],
+        [
+          382,
+          75
+        ],
+        [
+          357,
+          99
+        ],
+        [
+          303,
+          108
+        ],
+        [
+          246,
+          98
+        ],
+        [
+          246,
+          60
+        ],
+        [
+          305,
+          60
+        ],
+        [
+          452,
+          39
+        ],
+        [
+          531,
+          91
+        ],
+        [
+          547,
+          216
+        ],
+        [
+          513,
+          305
+        ],
+        [
+          391,
+          320
+        ],
+        [
+          265,
+          327
+        ],
+        [
+          174,
+          312
+        ],
+        [
+          133,
+          284
+        ],
+        [
+          103,
+          219
+        ],
+        [
+          101,
+          140
+        ],
+        [
+          133,
+          88
+        ],
+        [
+          192,
+          64
+        ],
+        [
+          246,
+          60
+        ]
+      ],
+      "blendmode": "rgba_mult",
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "overlay": true
+    }
+  ],
+  "startups": {
+    "unassigned": [
+      [
+        320,
+        50
+      ],
+      [
+        320,
+        80
+      ],
+      [
+        320,
+        110
+      ],
+      [
+        320,
+        140
+      ]
+    ],
+    "groups": [
+      {
+        "popspots": {
+          "left": [
+            183,
+            248
+          ],
+          "right": [
+            238,
+            248
+          ],
+          "up": [
+            212,
+            231
+          ],
+          "down": [
+            213,
+            265
+          ]
+        },
+        "assigned": [
+          [
+            171,
+            215
+          ],
+          [
+            146,
+            215
+          ],
+          [
+            120,
+            215
+          ],
+          [
+            87,
+            215
+          ]
+        ],
+        "interactions": {
+          "left": "startup-1-left",
+          "right": "startup-1-right",
+          "up": "startup-1-up",
+          "down": "startup-1-down"
+        }
+      },
+      {
+        "popspots": {
+          "left": [
+            192,
+            143
+          ],
+          "right": [
+            246,
+            144
+          ],
+          "up": [
+            217,
+            127
+          ],
+          "down": [
+            215,
+            157
+          ]
+        },
+        "assigned": [
+          [
+            186,
+            102
+          ],
+          [
+            163,
+            102
+          ],
+          [
+            140,
+            102
+          ],
+          [
+            119,
+            102
+          ]
+        ],
+        "interactions": {
+          "left": "startup-2-left",
+          "right": "startup-2-right",
+          "up": "startup-2-up",
+          "down": "startup-2-down"
+        }
+      },
+      {
+        "popspots": {
+          "left": [
+            394,
+            119
+          ],
+          "right": [
+            444,
+            119
+          ],
+          "up": [
+            421,
+            103
+          ],
+          "down": [
+            423,
+            138
+          ]
+        },
+        "assigned": [
+          [
+            452,
+            84
+          ],
+          [
+            471,
+            84
+          ],
+          [
+            499,
+            84
+          ],
+          [
+            523,
+            85
+          ]
+        ],
+        "interactions": {
+          "left": "startup-3-left",
+          "right": "startup-3-right",
+          "up": "startup-3-up",
+          "down": "startup-3-down"
+        }
+      },
+      {
+        "popspots": {
+          "left": [
+            398,
+            233
+          ],
+          "right": [
+            449,
+            232
+          ],
+          "up": [
+            422,
+            219
+          ],
+          "down": [
+            424,
+            249
+          ]
+        },
+        "assigned": [
+          [
+            453,
+            194
+          ],
+          [
+            483,
+            193
+          ],
+          [
+            512,
+            194
+          ],
+          [
+            542,
+            194
+          ]
+        ],
+        "interactions": {
+          "left": "startup-4-left",
+          "right": "startup-4-right",
+          "up": "startup-4-up",
+          "down": "startup-4-down"
+        }
+      }
+    ]
+  },
+  "score": {
+    "ol": {
+      "file": "resources/sets/street/OL-score.png",
+      "position": [
+        46.1578947368421,
+        448.4736842105263
+      ]
+    },
+    "player1": {
+      "life": {
+        "position": [
+          -3,
+          325
+        ],
+        "file4": "/resources/ui/saloon/player-1/player-1-00.png",
+        "file3": "/resources/ui/saloon/player-1/player-1-01.png",
+        "file2": "/resources/ui/saloon/player-1/player-1-02.png",
+        "file1": "/resources/ui/saloon/player-1/player-1-03.png"
+      },
+      "coins_position": [
+        13,
+        338
+      ],
+      "bullet": {
+        "position": [
+          13,
+          325
+        ],
+        "on": "/resources/ui/saloon/bullet.png",
+        "off": "/resources/ui/saloon/bullet_off.png"
+      }
+    },
+    "player2": {
+      "life": {
+        "position": [
+          41,
+          325
+        ],
+        "file4": "/resources/ui/saloon/player-2/player-2-00.png",
+        "file3": "/resources/ui/saloon/player-2/player-2-01.png",
+        "file2": "/resources/ui/saloon/player-2/player-2-02.png",
+        "file1": "/resources/ui/saloon/player-2/player-2-03.png"
+      },
+      "coins_position": [
+        51,
+        338
+      ],
+      "bullet": {
+        "position": [
+          51,
+          325
+        ],
+        "on": "/resources/ui/saloon/bullet.png",
+        "off": "/resources/ui/saloon/bullet_off.png"
+      }
+    },
+    "player3": {
+      "life": {
+        "position": [
+          95,
+          325
+        ],
+        "file4": "/resources/ui/saloon/player-3/player-3-00.png",
+        "file3": "/resources/ui/saloon/player-3/player-3-01.png",
+        "file2": "/resources/ui/saloon/player-3/player-3-02.png",
+        "file1": "/resources/ui/saloon/player-3/player-3-03.png"
+      },
+      "coins_position": [
+        97,
+        338
+      ],
+      "bullet": {
+        "position": [
+          97,
+          325
+        ],
+        "on": "/resources/ui/saloon/bullet.png",
+        "off": "/resources/ui/saloon/bullet_off.png"
+      }
+    },
+    "player4": {
+      "life": {
+        "position": [
+          141,
+          325
+        ],
+        "file4": "/resources/ui/saloon/player-4/player-4-00.png",
+        "file3": "/resources/ui/saloon/player-4/player-4-01.png",
+        "file2": "/resources/ui/saloon/player-4/player-4-02.png",
+        "file1": "/resources/ui/saloon/player-4/player-4-03.png"
+      },
+      "coins_position": [
+        143,
+        338
+      ],
+      "bullet": {
+        "position": [
+          143,
+          325
+        ],
+        "on": "/resources/ui/saloon/bullet.png",
+        "off": "/resources/ui/saloon/bullet_off.png"
+      }
+    }
+  },
+  "fences": [],
+  "no_go_zones": [
+    [
+      -91,
+      -11,
+      92,
+      385
+    ],
+    [
+      -16,
+      322,
+      208,
+      50
+    ],
+    [
+      190,
+      360,
+      463,
+      41
+    ],
+    [
+      641,
+      -6,
+      46,
+      402
+    ],
+    [
+      -67,
+      -70,
+      738,
+      69
+    ],
+    [
+      416,
+      229,
+      16,
+      8
+    ],
+    [
+      206,
+      137,
+      20,
+      10
+    ],
+    [
+      203,
+      243,
+      18,
+      10
+    ],
+    [
+      414,
+      114,
+      16,
+      11
+    ]
+  ],
+  "walls": [],
+  "interactions": [
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "play_once": true,
+      "action": "startup",
+      "id": "startup-2-left",
+      "busy": true,
+      "lockable": true,
+      "direction": "right",
+      "insound": null,
+      "outsound": null,
+      "zone": [
+        180,
+        129,
+        25,
+        25
+      ],
+      "target": [
+        192.6303907273672,
+        143.53105058809612
+      ],
+      "attraction": [
+        175,
+        123,
+        23,
+        40
+      ],
+      "position": [
+        28,
+        45
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "play_once": true,
+      "action": "startup",
+      "id": "startup-2-up",
+      "busy": true,
+      "lockable": true,
+      "direction": "down",
+      "insound": null,
+      "outsound": null,
+      "zone": [
+        204,
+        114,
+        25,
+        25
+      ],
+      "target": [
+        217.33002366862118,
+        127.47978867060417
+      ],
+      "attraction": [
+        196,
+        114,
+        46,
+        16
+      ],
+      "position": [
+        52,
+        22
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "play_once": true,
+      "action": "startup",
+      "id": "startup-2-right",
+      "busy": true,
+      "lockable": true,
+      "direction": "left",
+      "insound": null,
+      "outsound": null,
+      "zone": [
+        233,
+        130,
+        25,
+        25
+      ],
+      "target": [
+        246.57168277305067,
+        144.3867550815205
+      ],
+      "attraction": [
+        233,
+        126,
+        39,
+        32
+      ],
+      "position": [
+        78,
+        43
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "play_once": true,
+      "action": "startup",
+      "id": "startup-2-down",
+      "busy": true,
+      "lockable": true,
+      "direction": "up",
+      "insound": null,
+      "outsound": null,
+      "zone": [
+        203,
+        145,
+        25,
+        25
+      ],
+      "target": [
+        215.51516062703462,
+        157.31595029713077
+      ],
+      "attraction": [
+        199,
+        147,
+        37,
+        30
+      ],
+      "position": [
+        52,
+        70
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "play_once": true,
+      "action": "startup",
+      "id": "startup-1-up",
+      "busy": true,
+      "lockable": true,
+      "direction": "down",
+      "insound": null,
+      "outsound": null,
+      "zone": [
+        200,
+        219,
+        25,
+        25
+      ],
+      "target": [
+        212.38579746426427,
+        232.56880982251465
+      ],
+      "attraction": [
+        192,
+        211,
+        42,
+        24
+      ],
+      "position": [
+        55,
+        289
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "play_once": true,
+      "action": "startup",
+      "id": "startup-1-right",
+      "busy": true,
+      "lockable": true,
+      "direction": "left",
+      "insound": null,
+      "outsound": null,
+      "zone": [
+        226,
+        235,
+        25,
+        25
+      ],
+      "target": [
+        238.25832248761762,
+        248.21390882158053
+      ],
+      "attraction": [
+        235,
+        231,
+        29,
+        33
+      ],
+      "position": [
+        82,
+        313
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "play_once": true,
+      "action": "startup",
+      "id": "startup-1-left",
+      "busy": true,
+      "lockable": true,
+      "direction": "right",
+      "insound": null,
+      "outsound": null,
+      "zone": [
+        170,
+        234,
+        25,
+        25
+      ],
+      "target": [
+        183.48386843670517,
+        248.82547422639024
+      ],
+      "attraction": [
+        162,
+        228,
+        35,
+        39
+      ],
+      "position": [
+        32,
+        314
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "play_once": true,
+      "action": "startup",
+      "id": "startup-1-down",
+      "busy": true,
+      "lockable": true,
+      "direction": "up",
+      "insound": null,
+      "outsound": null,
+      "zone": [
+        201,
+        251,
+        25,
+        25
+      ],
+      "target": [
+        213.76681917886714,
+        265.1525089265103
+      ],
+      "attraction": [
+        196,
+        265,
+        38,
+        20
+      ],
+      "position": [
+        54,
+        336
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "play_once": true,
+      "action": "startup",
+      "id": "startup-3-up",
+      "busy": true,
+      "lockable": true,
+      "direction": "down",
+      "insound": null,
+      "outsound": null,
+      "zone": [
+        410,
+        89,
+        25,
+        25
+      ],
+      "target": [
+        422.0929433679779,
+        103.60651317288759
+      ],
+      "attraction": [
+        405,
+        77,
+        35,
+        35
+      ],
+      "position": [
+        559,
+        25
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "play_once": true,
+      "action": "startup",
+      "id": "startup-3-right",
+      "busy": true,
+      "lockable": true,
+      "direction": "left",
+      "insound": null,
+      "outsound": null,
+      "zone": [
+        432,
+        106,
+        25,
+        25
+      ],
+      "target": [
+        443.7933625311685,
+        119.76549057892079
+      ],
+      "attraction": [
+        442,
+        103,
+        35,
+        35
+      ],
+      "position": [
+        598,
+        50
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "play_once": false,
+      "action": "startup",
+      "id": "startup-3-down",
+      "busy": true,
+      "lockable": true,
+      "direction": "up",
+      "insound": null,
+      "outsound": null,
+      "zone": [
+        410,
+        126,
+        25,
+        25
+      ],
+      "target": [
+        422.9850736314357,
+        138.39077369980308
+      ],
+      "attraction": [
+        406,
+        131,
+        35,
+        35
+      ],
+      "position": [
+        559,
+        72
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "play_once": true,
+      "action": "startup",
+      "id": "startup-3-left",
+      "busy": true,
+      "lockable": true,
+      "direction": "right",
+      "insound": null,
+      "outsound": null,
+      "zone": [
+        382,
+        106,
+        25,
+        25
+      ],
+      "target": [
+        394.81382413874513,
+        119.79471051316321
+      ],
+      "attraction": [
+        371,
+        101,
+        35,
+        35
+      ],
+      "position": [
+        512,
+        44
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "play_once": true,
+      "action": "startup",
+      "id": "startup-4-up",
+      "busy": true,
+      "lockable": true,
+      "direction": "down",
+      "insound": null,
+      "outsound": null,
+      "zone": [
+        410,
+        206,
+        25,
+        25
+      ],
+      "target": [
+        422.09294336797797,
+        219.72286247436224
+      ],
+      "attraction": [
+        397,
+        195,
+        51,
+        26
+      ],
+      "position": [
+        564,
+        294
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "play_once": true,
+      "action": "startup",
+      "id": "startup-4-right",
+      "busy": true,
+      "lockable": true,
+      "direction": "left",
+      "insound": null,
+      "outsound": null,
+      "zone": [
+        435,
+        218,
+        23,
+        25
+      ],
+      "target": [
+        447.67605060736884,
+        231.03188549842906
+      ],
+      "attraction": [
+        445,
+        211,
+        22,
+        37
+      ],
+      "position": [
+        602,
+        310
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "play_once": true,
+      "action": "startup",
+      "id": "startup-4-down",
+      "busy": true,
+      "lockable": true,
+      "direction": "up",
+      "insound": null,
+      "outsound": null,
+      "zone": [
+        412,
+        236,
+        25,
+        25
+      ],
+      "target": [
+        424.7693341583512,
+        248.13975523497132
+      ],
+      "attraction": [
+        400,
+        242,
+        50,
+        26
+      ],
+      "position": [
+        564,
+        326
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "play_once": true,
+      "action": "startup",
+      "id": "startup-4-left",
+      "busy": true,
+      "lockable": true,
+      "direction": "right",
+      "insound": null,
+      "outsound": null,
+      "zone": [
+        385,
+        218,
+        25,
+        26
+      ],
+      "target": [
+        398.2940966555025,
+        232.37008089361572
+      ],
+      "attraction": [
+        372,
+        215,
+        35,
+        34
+      ],
+      "position": [
+        517,
+        306
+      ]
+    }
+  ],
+  "popspots": [
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        84,
+        39
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        292,
+        70
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        335,
+        150
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        298,
+        239
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        230,
+        135
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        446,
+        26
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        546,
+        54
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        583,
+        137
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        588,
+        237
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        568,
+        324
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        539,
+        219
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        103,
+        211
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        14,
+        268
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        36,
+        124
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        115,
+        162
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        293,
+        338
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        456,
+        350
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        504,
+        181
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        203,
+        37
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        132,
+        85
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        20,
+        52
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        75,
+        280
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        360,
+        290
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        529,
+        296
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        610,
+        168
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        603,
+        42
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        147,
+        48
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        349,
+        48
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        511,
+        93
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        602,
+        80
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        303,
+        185
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        62,
+        192
+      ]
+    }
+  ],
+  "stairs": [],
+  "backgrounds": [
+    {
+      "file": "/resources/placeholder/No name.png",
+      "position": [
+        0,
+        0
+      ],
+      "blendmode": "normal"
+    }
+  ],
+  "targets": [],
+  "npcs": [],
+  "characters": [
+    "resources/animdata/hollowknight.json"
+  ],
+  "overlays": [],
+  "vfx": [
+    {
+      "name": "vomit",
+      "type": "static",
+      "file": "resources/props/vomit.png",
+      "y": -1000,
+      "blendmode": "normal"
+    },
+    {
+      "name": "coin-alert",
+      "type": "animated",
+      "file": "resources/vfx/coin-alert.json",
+      "blendmode": "normal"
+    }
+  ],
+  "interactive_props": [
+    {
+      "name": "bottle",
+      "action": "drink",
+      "insound": "resources/sounds/glouglou.wav",
+      "outsound": null,
+      "offset": [
+        20,
+        -20
+      ],
+      "target": [
+        -20,
+        20
+      ],
+      "play_once": false,
+      "zone": [
+        -40,
+        0,
+        40,
+        30
+      ],
+      "image": "resources/props/beer.png",
+      "switch": 15,
+      "attraction": [
+        -100,
+        -30,
+        100,
+        100
+      ],
+      "direction": "right",
+      "lockable": false,
+      "blendmode": "normal"
+    }
+  ],
+  "props": []
+}

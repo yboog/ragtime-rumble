@@ -22,6 +22,7 @@ class PropEditor(BaseEditor):
             self.values_changed)
 
         self.image_filepath = FileLineEdit(self.document, '*.png')
+        self.image_filepath.edited.connect(self.image_changed)
 
         self.position = IntArrayEditor()
         self.position.value_changed.connect(self.values_changed)
@@ -79,3 +80,7 @@ class PropEditor(BaseEditor):
             'center': self.center.value(),
             'position': self.position.value(),
             'box': self.box.values()}
+
+    def image_changed(self):
+        self.values_changed()
+        self.document.update_qimages()

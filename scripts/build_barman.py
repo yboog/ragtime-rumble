@@ -1,5 +1,4 @@
 
-import sys
 import json
 from PySide6 import QtGui, QtCore
 import PIL.Image

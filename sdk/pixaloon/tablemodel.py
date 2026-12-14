@@ -76,7 +76,7 @@ class BackgroundPlaceHolderModel(AbstractTableModel):
             if index.column() == 0:
                 return ph[index.row()]['type']
             if index.column() == 1:
-                return str(ph[index.row()]['color'])
+                return str(ph[index.row()].get('color', 'None'))
 
 
 class ShadowModel(AbstractTableModel):
@@ -145,7 +145,7 @@ class OverlaysModel(AbstractTableModel):
 
 
 class StairModel(AbstractTableModel):
-    HEADERS = ('Zone', 'Inclination')
+    HEADERS = ('TopLeft', 'Inclination')
     DATAKEY = 'stairs'
     SELECTION_TOOL = Selection.STAIR
 
@@ -157,7 +157,7 @@ class StairModel(AbstractTableModel):
         row, col = index.row(), index.column()
         stair = self.document.data['stairs'][row]
         if col == 0:
-            return str(stair['zone'])
+            return str(stair['polygon'][0])
         if col == 1:
             return str(stair['inclination'])
 

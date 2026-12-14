@@ -2,7 +2,8 @@ from PySide6 import QtCore, QtGui
 from pixaloon.data import get_stair_line, get_interaction_text
 from pixaloon.canvas.viewport import ViewportMapper
 from pixaloon.selection import Selection
-from pixaloon.io import get_image, get_tile
+from pixaloon.io import get_image, get_tile, get_item
+from pixaloon.mathutils import start_end_to_rect_data
 
 
 def paint_canvas_base(painter, document, viewportmapper, rect):
@@ -44,8 +45,14 @@ def paint_canvas_base(painter, document, viewportmapper, rect):
 
 def paint_background_placeholder(
         painter, placeholder, viewportmapper, selected=False, no_border=False):
-    color = QtGui.QColor(*placeholder['color'])
+    if placeholder['type'] == 'item':
+        image = get_item(placeholder['image'])
+        rect = QtCore.QRectF(*placeholder['data'], *image.size().toTuple())
+        rect = viewportmapper.to_viewport_rect(rect).toRect()
+        painter.drawImage(rect, image)
+        return
     brush = None
+    color = QtGui.QColor(*placeholder['color'])
     if placeholder['tile'] is not None:
         pixmap = QtGui.QPixmap.fromImage(get_tile(placeholder['tile']))
         pixmap = pixmap.scaled(
@@ -104,11 +111,16 @@ def paint_canvas_selection(painter, document, viewportmapper):
                 point = viewportmapper.to_viewport_coords(point)
                 painter.drawEllipse(point, 4, 4)
         case Selection.STAIR:
-            paint_rect_object(
+            paint_polygon(
                 painter=painter,
-                rect=document.data['stairs'][selection.data]['zone'],
+                polygon=document.data['stairs'][selection.data]['polygon'],
                 viewportmapper=viewportmapper,
                 selected=True)
+            # paint_rect_object(
+            #     painter=painter,
+            #     rect=document.data['stairs'][selection.data]['zone'],
+            #     viewportmapper=viewportmapper,
+            #     selected=True)
         case Selection.PROP:
             prop = document.data['props'][selection.data]
             image = document.props[selection.data]
@@ -342,9 +354,9 @@ def paint_canvas_stairs(painter, document, viewportmapper):
         painter.setPen(color)
         color.setAlpha(50)
         painter.setBrush(color)
-        rect = QtCore.QRect(*stair['zone'])
+        paint_polygon(painter, stair['polygon'], viewportmapper, color=color)
+        rect = QtCore.QRect(*polygon_rect(stair['polygon']))
         rect = viewportmapper.to_viewport_rect(rect)
-        painter.drawRect(rect)
         painter.setPen(QtCore.Qt.white)
         line = get_stair_line(rect, stair['inclination'])
         painter.drawLine(line)
@@ -726,3 +738,11 @@ def paint_selected_chicken(painter, npc, viewportmapper):
     painter.setBrush(QtCore.Qt.NoBrush)
     radius = viewportmapper.to_viewport(npc['run_radius'])
     painter.drawEllipse(p, radius, radius)
+
+
+def polygon_rect(polygon):
+    l = min((e[0] for e in polygon))
+    r = max((e[0] for e in polygon))
+    t = min((e[1] for e in polygon))
+    b = max((e[1] for e in polygon))
+    return l, t, r - l, b - t

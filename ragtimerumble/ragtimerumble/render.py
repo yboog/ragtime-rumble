@@ -7,6 +7,7 @@ from ragtimerumble.character import Character
 from ragtimerumble.config import LOOP_STATUSES, DIRECTIONS
 from ragtimerumble.gameloop import column_to_group
 from ragtimerumble.io import (
+    BLENDMODES,
     get_image, get_font, load_image, get_coin_stack, get_score_player_icon,
     get_round_image, get_round_total_image, get_scoresheet_text,
     get_build_name, get_menu_text, get_game_over_header)
@@ -24,19 +25,7 @@ MESSAGE_FONT_SIZE = 8
 MESSAGE_FONT_FILE = 'Pixel-Western.otf'
 TEXT_FONT_FILE = 'Retro-Gaming.ttf'
 LOSER_POSITIONS = [(125, 240), (305, 240), (490, 240)]
-BLENDMODES = {
-    'normal': 0,
-    'rgba_add': pygame.BLEND_RGBA_ADD,
-    'rgba_sub': pygame.BLEND_RGBA_SUB,
-    'rgba_mult': pygame.BLEND_RGBA_MULT,
-    'rgba_min': pygame.BLEND_RGBA_MIN,
-    'rgba_max': pygame.BLEND_RGBA_MAX,
-    'rgb_add': pygame.BLEND_RGB_ADD,
-    'rgb_sub': pygame.BLEND_RGB_SUB,
-    'rgb_mult': pygame.BLEND_RGB_MULT,
-    'rgb_min': pygame.BLEND_RGB_MIN,
-    'rgb_max': pygame.BLEND_RGB_MAX,
-}
+
 
 
 def render_game(screen, loop):
@@ -630,11 +619,13 @@ def render_scene(screen, scene):
     if scene.black_screen_countdown or scene.white_screen_countdown:
         render_death_screen(screen, scene)
         return
+
     # Background.
     for background in scene.backgrounds:
         screen.blit(get_image(background.image), background.position)
     duel_surface = pygame.Surface(screen.get_size(), pygame.SRCALPHA)
-    # Duel.
+
+    # Duel UI
     duel_surface.set_alpha(50)
     for character in scene.characters:
         if character.duel_target:
@@ -642,10 +633,24 @@ def render_scene(screen, scene):
             pos2 = character.duel_target.coordinates.position
             pygame.draw.line(duel_surface, (255, 255, 0), pos1, pos2, 6)
     screen.blit(duel_surface, (0, 0))
+
     # Background.
     elements = sorted(scene.elements, key=lambda elt: elt.switch)
     for element in elements:
         render_element(screen, element)
+        # Render character in non overlay shadow zone
+        if not isinstance(element, Character):
+            continue
+        shadow_zone = element.shadow_zone(overlay=False)
+        if shadow_zone is None:
+            continue
+        image = get_image(
+            element.image,
+            lighting=True,
+            color=shadow_zone['color'],
+            blendmode=shadow_zone['blendmode'])
+        screen.blit(image, element.render_position)
+
     # Possible duel.
     duel_surface = pygame.Surface(screen.get_size(), pygame.SRCALPHA)
     duel_surface.set_alpha(50)
@@ -665,19 +670,22 @@ def render_scene(screen, scene):
         image.fill((255, 255, 255), special_flags=pygame.BLEND_ADD)
         image.set_alpha(50)
         screen.blit(image, character.render_position)
-    # Scores.
-    render_players_ol_score(screen, scene)
 
-    for character in scene.characters:
-        shadow_zone = character.shadow_zone()
+    # render overlay shadowing
+    for character in sorted(scene.characters, key=lambda elt: elt.switch):
+        shadow_zone = character.shadow_zone(overlay=True)
         if shadow_zone is None:
             continue
         original = get_image(character.image)
         silhouette = pygame.Surface(original.get_size(), pygame.SRCALPHA)
         silhouette.fill(shadow_zone['color'])
-        silhouette.blit(original, (0, 0), special_flags=pygame.BLEND_RGBA_MULT)
+        silhouette.blit(
+            original, (0, 0),
+            special_flags=BLENDMODES[shadow_zone['blendmode']])
 
         screen.blit(silhouette, character.render_position)
+    # Scores.
+    render_players_ol_score(screen, scene)
 
     if not debug.active:
         return

@@ -327,9 +327,9 @@ class Character:
             zone for zone in zones if
             zone.attract(self.coordinates.position)), None)
 
-    def shadow_zone(self):
+    def shadow_zone(self, overlay=True):
         box = get_box(self.coordinates.position, self.box)
-        return self.scene.instersected_shadow_zone(box)
+        return self.scene.instersected_shadow_zone(box, overlay=overlay)
 
     def go_to(self, position, zone=None):
         self.status = CHARACTER_STATUSES.AUTOPILOT

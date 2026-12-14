@@ -6,7 +6,6 @@ import random
 import itertools
 from ragtimerumble import preferences
 from ragtimerumble.config import GAMEROOT, PALLETTES_COUNT
-from ragtimerumble.joystick import get_current_commands
 
 
 _ambiance_channel = None
@@ -21,6 +20,24 @@ _dispatcher_music = None
 _scene_music = None
 _menu_texts = {}
 _scoresheet_texts = {}
+
+BLENDMODES = {
+    'normal': 0,
+    'rgba_add': pygame.BLEND_RGBA_ADD,
+    'rgba_sub': pygame.BLEND_RGBA_SUB,
+    'rgba_mult': pygame.BLEND_RGBA_MULT,
+    'rgba_min': pygame.BLEND_RGBA_MIN,
+    'rgba_max': pygame.BLEND_RGBA_MAX,
+    'rgb_add': pygame.BLEND_RGB_ADD,
+    'rgb_sub': pygame.BLEND_RGB_SUB,
+    'rgb_mult': pygame.BLEND_RGB_MULT,
+    'rgb_min': pygame.BLEND_RGB_MIN,
+    'rgb_max': pygame.BLEND_RGB_MAX,
+    'add': pygame.BLEND_ADD,
+    'sub': pygame.BLEND_SUB,
+    'mult': pygame.BLEND_MULT,
+    'min': pygame.BLEND_MIN
+}
 
 
 def play_coin_sound():
@@ -325,8 +342,17 @@ def get_score_player_icon(index, is_winner):
         f'p{index + 1}-{"win" if is_winner else "lose"}.png')
 
 
-def get_image(image_id):
-    return _image_store.get(image_id)
+def get_image(image_id, lighting=False, color=None, blendmode=None):
+    if not lighting:
+        return _image_store.get(image_id)
+    string_color = ",".join(str(c) for c in color)
+    lighting_image_id = f'{image_id}|lighting:{string_color}:{blendmode}'
+    if lighting_image_id not in _image_store:
+        image = get_image(image_id).copy()
+        image.fill(color[:3], special_flags=BLENDMODES[blendmode])
+        image.set_alpha(color[3])
+        _image_store[lighting_image_id] = image
+    return _image_store.get(lighting_image_id)
 
 
 def load_image(filename, key_color=None, flipped=False):

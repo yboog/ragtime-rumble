@@ -5,6 +5,7 @@ from pixaloon.filewidget import FileLineEdit
 from pixaloon.editors.base import BaseEditor
 from pixaloon.widgets import BlendmodeSelector
 
+
 class BackgroundEditor(BaseEditor):
     def __init__(self, parent=None):
         super().__init__(parent)
@@ -15,6 +16,8 @@ class BackgroundEditor(BaseEditor):
 
         self.image_filepath = FileLineEdit(self.document, '*.png')
         self.image_filepath.edited.connect(self.values_changed)
+        self.image_filepath.edited.connect(
+            lambda: self.document.update_qimages())
 
         self.position = IntArrayEditor()
         self.position.value_changed.connect(self.values_changed)

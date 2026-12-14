@@ -4269,7 +4269,29 @@
       ]
     }
   ],
-  "stairs": [],
+  "stairs": [
+    {
+      "inclination": 1.0,
+      "polygon": [
+        [
+          330,
+          130
+        ],
+        [
+          418,
+          41
+        ],
+        [
+          433,
+          61
+        ],
+        [
+          346,
+          149
+        ]
+      ]
+    }
+  ],
   "backgrounds": [
     {
       "file": "resources/sets/street/UL-bg.png",
@@ -4925,7 +4947,9 @@
           267,
           90
         ]
-      ]
+      ],
+      "blendmode": "rgba_mult",
+      "overlay": true
     },
     {
       "color": [
@@ -4958,7 +4982,9 @@
       ],
       "gametypes": [
         "advanced"
-      ]
+      ],
+      "blendmode": "rgba_mult",
+      "overlay": true
     }
   ],
   "npcs": [

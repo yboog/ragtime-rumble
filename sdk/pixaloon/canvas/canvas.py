@@ -172,8 +172,8 @@ class LevelCanvas(QtWidgets.QWidget):
             if 'stairs' in self.document.elements_to_render:
                 paint_canvas_stairs(
                     painter, self.document, self.document.viewportmapper)
-        except BaseException:
-            print('stairs')
+        except BaseException as e:
+            print('stairs', str(e))
 
         try:
             if 'targets' in self.document.elements_to_render:

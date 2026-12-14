@@ -30,7 +30,7 @@ pygame.joystick.init()
 load_skins()
 load_main_resources()
 loop = GameLoop(
-    unlocked_fps=arguments.unlocked_fps,
+    unlocked_fps= arguments.unlocked_fps,
     default_scene=arguments.default_scene,
     loop_on_default_scene=arguments.loop_on_default_scene)
 

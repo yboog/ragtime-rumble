@@ -7,7 +7,7 @@ from ragtimerumble.config import (
     HARD_PATH_SELECTION_RADIUS)
 from ragtimerumble.config import (
     CHARACTER_STATUSES, HARD_PATH_USAGE_PROBABILITY)
-from ragtimerumble.coordinates import path_cross_rect
+from ragtimerumble.coordinates import path_cross_polygon
 from ragtimerumble.io import choice_death_sentence
 from ragtimerumble.pathfinding import (
     shortest_path, smooth_path_to_path, equilateral_path,
@@ -167,7 +167,7 @@ class Npc:
         destination = choice_destination(self.scene, position, box)
         path = func(position, destination)
         for stair in self.scene.stairs:  # Avoid smooth path in stairs.
-            if path_cross_rect(path, stair['zone']):
+            if path_cross_polygon(path, stair['polygon']):
                 return self.build_path()
         return func(position, destination)
 

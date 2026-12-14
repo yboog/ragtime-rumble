@@ -4,7 +4,8 @@ from pixaloon.canvas.tools.npc import NpcTool
 from pixaloon.canvas.tools.path import PathTool
 from pixaloon.canvas.tools.placeholder import PlaceHolderTool
 from pixaloon.canvas.tools.popspots import PopSpotTool
-from pixaloon.canvas.tools.square import FenceTool, StairTool
+from pixaloon.canvas.tools.square import FenceTool
+from pixaloon.canvas.tools.stair import StairTool
 from pixaloon.canvas.tools.score import ScoreTool
 from pixaloon.canvas.tools.shadow import ShadowTool
 from pixaloon.canvas.tools.startups import StartupTool

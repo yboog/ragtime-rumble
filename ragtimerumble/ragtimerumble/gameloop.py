@@ -4,8 +4,9 @@ from copy import deepcopy
 from ragtimerumble import preferences
 from ragtimerumble.io import (
     list_joysticks, stop_ambiance, play_dispatcher_music, quit_event,
-    stop_sound, play_sound, get_current_commands, stop_scene_music,
+    stop_sound, play_sound, stop_scene_music,
     stop_dispatcher_music, play_scene_music)
+from ragtimerumble.joystick import get_current_commands
 from ragtimerumble.config import (
     LOOP_STATUSES, COUNTDOWNS, DIRECTIONS)
 from ragtimerumble.menu import (
@@ -109,6 +110,7 @@ class GameLoop:
             stop_sound(self.scene.ambiance)
             stop_scene_music()
             self.show_score()
+
         if not self.unlocked_fps:
             self.clock.tick(60)
 

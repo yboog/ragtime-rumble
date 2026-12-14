@@ -1,6 +1,6 @@
 import os
 from PySide6 import QtCore, QtWidgets, QtGui
-from pixaloon.io import list_tiles, get_tile
+from pixaloon.io import list_tiles, get_tile, list_items, get_item
 
 
 class GameTypesSelector(QtWidgets.QListWidget):
@@ -54,7 +54,11 @@ class BlendmodeSelector(QtWidgets.QComboBox):
             'rgb_sub',
             'rgb_mult',
             'rgb_min',
-            'rgb_max'))
+            'rgb_max',
+            'add',
+            'sub',
+            'mult',
+            'min'))
 
     def set_blendmode(self, blendmode):
         self.setCurrentText(blendmode)
@@ -105,6 +109,36 @@ class TileSelector(QtWidgets.QWidget):
             return None
         return self.tiles.currentText()
 
+class ItemSelector(QtWidgets.QWidget):
+    edited = QtCore.Signal()
+
+    def __init__(self, parent=None):
+        super().__init__(parent)
+        self.items = QtWidgets.QComboBox()
+        self.items.addItems(list_items())
+        self.items.currentIndexChanged.connect(self.set_current_item)
+        self.items.currentIndexChanged.connect(lambda _: self.edited.emit())
+        self.display = QtWidgets.QLabel()
+        self.display.setFixedSize(QtCore.QSize(64, 64))
+
+        layout = QtWidgets.QHBoxLayout(self)
+        layout.setContentsMargins(0, 0, 0, 0)
+        layout.addWidget(self.items, alignment=QtCore.Qt.AlignTop)
+        layout.addWidget(self.display)
+
+        self.set_current_item()
+
+    def set_current_item(self):
+        item = self.items.currentText()
+        self.display.setPixmap(QtGui.QPixmap.fromImage(get_item(item)))
+
+    def set_item(self, item):
+        self.blockSignals(True)
+        self.items.setCurrentText(item)
+        self.blockSignals(False)
+
+    def item(self):
+        return self.items.currentText()
 
 class SpriteSheetSelector(QtWidgets.QComboBox):
     edited = QtCore.Signal()

@@ -97,6 +97,8 @@ EMPTY_ANIMDATA = {
         'hitbox': [-10, -40, 20, 40],
         'palettes': [],
         'animations': {
+            'affraid': {'images': [], 'exposures': []},
+            'asleep': {'images': [], 'exposures': []},
             'bet': {'images': [], 'exposures': []},
             'balcony': {'images': [], 'exposures': []},
             'call': {'images': [], 'exposures': []},
@@ -104,6 +106,7 @@ EMPTY_ANIMDATA = {
             'death': {'images': [], 'exposures': []},
             'defeat': {'images': [], 'exposures': []},
             'drink': {'images': [], 'exposures': []},
+            'hands-up': {'images': [], 'exposures': []},
             'gunshot': {'images': [], 'exposures': []},
             'idle': {'images': [], 'exposures': []},
             'order': {'images': [], 'exposures': []},
@@ -111,11 +114,9 @@ EMPTY_ANIMDATA = {
             'smoke': {'images': [], 'exposures': []},
             'suspicious': {'images': [], 'exposures': []},
             'startup': {'images': [], 'exposures': []},
-            'sweating': {'images': [], 'exposures': []},
             'vomit': {'images': [], 'exposures': []},
             'victory': {'images': [], 'exposures': []},
             'walk': {'images': [], 'exposures': []},
-            'water': {'images': [], 'exposures': []},
             'walk-back': {'images': [], 'exposures': []},
         }
     }

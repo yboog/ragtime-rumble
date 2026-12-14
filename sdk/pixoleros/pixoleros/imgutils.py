@@ -36,6 +36,7 @@ def list_rgb_colors(image):
 
 
 def fill_canvas(canvas, images, column_lenght, frame_width, frame_height):
+    canvas.fill(QtCore.Qt.transparent)
     painter = QtGui.QPainter(canvas)
     row, column = 0, 0
     for image in images:

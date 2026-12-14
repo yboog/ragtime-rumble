@@ -2061,6 +2061,46 @@
           255,
           255
         ]
+      },
+      {
+        "type": "item",
+        "data": [
+          351,
+          92
+        ],
+        "image": "carpet.png"
+      },
+      {
+        "type": "item",
+        "data": [
+          158,
+          69
+        ],
+        "image": "bottle-3.png"
+      },
+      {
+        "type": "item",
+        "data": [
+          149,
+          71
+        ],
+        "image": "bottle-4.png"
+      },
+      {
+        "type": "item",
+        "data": [
+          153,
+          77
+        ],
+        "image": "bottle-5.png"
+      },
+      {
+        "type": "item",
+        "data": [
+          144,
+          76
+        ],
+        "image": "bottle-6.png"
       }
     ]
   },

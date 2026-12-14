@@ -21,8 +21,6 @@ class Document(QtCore.QObject):
         self.navigator: Navigator = Navigator()
         self.gameroot = gameroot.replace('\\', '/')
         self.spritesheets = list_spritesheets(self)
-        import pprint
-        pprint.pprint(self.spritesheets)
 
         self.elements_to_render = []
         self.gametypes_display_filters = ['basic', 'advanced']

@@ -13,8 +13,8 @@
       ],
       "points": [
         [
-          38,
-          60
+          51,
+          70
         ],
         [
           41,
@@ -25,8 +25,8 @@
           142
         ],
         [
-          166,
-          116
+          162,
+          125
         ],
         [
           162,
@@ -172,75 +172,6 @@
       ],
       "points": [
         [
-          487,
-          345
-        ],
-        [
-          449,
-          331
-        ],
-        [
-          435,
-          305
-        ],
-        [
-          443,
-          274
-        ],
-        [
-          463,
-          256
-        ],
-        [
-          483,
-          232
-        ],
-        [
-          483,
-          212
-        ],
-        [
-          473,
-          192
-        ],
-        [
-          453,
-          175
-        ],
-        [
-          428,
-          162
-        ],
-        [
-          396,
-          148
-        ],
-        [
-          318,
-          125
-        ],
-        [
-          262,
-          122
-        ],
-        [
-          248,
-          105
-        ],
-        [
-          242,
-          79
-        ]
-      ],
-      "hard": false
-    },
-    {
-      "gametypes": [
-        "basic",
-        "advanced"
-      ],
-      "points": [
-        [
           290,
           193
         ],
@@ -298,16 +229,16 @@
           159
         ],
         [
-          24,
+          49,
           104
         ],
         [
-          28,
-          59
+          57,
+          70
         ],
         [
-          63,
-          43
+          86,
+          52
         ],
         [
           125,
@@ -665,24 +596,24 @@
       ],
       "points": [
         [
-          215,
-          143
+          220,
+          152
         ],
         [
           206,
-          143
+          152
         ],
         [
           176,
-          127
+          137
         ],
         [
           111,
-          127
+          137
         ],
         [
           86,
-          152
+          160
         ],
         [
           86,
@@ -845,8 +776,8 @@
           146
         ],
         [
-          12,
-          88
+          29,
+          118
         ]
       ],
       "hard": false
@@ -859,26 +790,26 @@
       "points": [
         [
           121,
-          127
+          147
         ],
         [
           77,
           140
         ],
         [
-          39,
+          55,
           127
         ],
         [
-          27,
+          64,
           83
         ],
         [
-          35,
+          78,
           58
         ],
         [
-          66,
+          108,
           46
         ],
         [
@@ -886,11 +817,11 @@
           62
         ],
         [
-          147,
+          164,
           82
         ],
         [
-          144,
+          162,
           121
         ],
         [
@@ -1315,20 +1246,20 @@
       ],
       "points": [
         [
-          66,
+          76,
           149
         ],
         [
-          42,
+          55,
           125
         ],
         [
-          28,
+          54,
           88
         ],
         [
-          39,
-          53
+          64,
+          61
         ],
         [
           107,
@@ -1356,11 +1287,11 @@
       ],
       "points": [
         [
-          148,
+          158,
           120
         ],
         [
-          152,
+          163,
           82
         ],
         [
@@ -1429,15 +1360,15 @@
           52
         ],
         [
-          30,
-          54
+          68,
+          61
         ],
         [
-          20,
+          62,
           89
         ],
         [
-          22,
+          34,
           124
         ]
       ],
@@ -1618,27 +1549,27 @@
           184
         ],
         [
-          19,
+          31,
           148
         ],
         [
-          34,
-          74
+          63,
+          92
         ],
         [
-          69,
-          44
+          75,
+          60
         ],
         [
           140,
           44
         ],
         [
-          145,
+          164,
           79
         ],
         [
-          140,
+          160,
           108
         ],
         [
@@ -2000,11 +1931,11 @@
           167
         ],
         [
-          136,
+          170,
           167
         ],
         [
-          136,
+          170,
           78
         ]
       ],
@@ -2339,7 +2270,7 @@
       "points": [
         [
           110,
-          130
+          140
         ],
         [
           68,
@@ -2407,15 +2338,15 @@
           145
         ],
         [
-          135,
-          128
+          150,
+          135
         ],
         [
           162,
           107
         ],
         [
-          175,
+          180,
           97
         ],
         [
@@ -2587,10 +2518,64 @@
         ]
       ],
       "hard": false
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "points": [
+        [
+          58,
+          77
+        ],
+        [
+          58,
+          149
+        ],
+        [
+          177,
+          149
+        ],
+        [
+          204,
+          162
+        ],
+        [
+          292,
+          162
+        ],
+        [
+          310,
+          143
+        ],
+        [
+          369,
+          143
+        ]
+      ],
+      "hard": true
     }
   ],
   "edit_data": {
-    "background_placeholders": []
+    "background_placeholders": [
+      {
+        "type": "rect",
+        "data": [
+          -3,
+          -7,
+          655,
+          380
+        ],
+        "tile": null,
+        "color": [
+          30,
+          30,
+          30,
+          255
+        ]
+      }
+    ]
   },
   "shadow_zones": [
     {
@@ -2621,7 +2606,9 @@
       "gametypes": [
         "basic",
         "advanced"
-      ]
+      ],
+      "blendmode": "rgba_mult",
+      "overlay": true
     },
     {
       "color": [
@@ -2651,7 +2638,9 @@
       "gametypes": [
         "basic",
         "advanced"
-      ]
+      ],
+      "blendmode": "rgba_mult",
+      "overlay": true
     },
     {
       "color": [
@@ -2681,7 +2670,9 @@
       "gametypes": [
         "basic",
         "advanced"
-      ]
+      ],
+      "blendmode": "rgba_mult",
+      "overlay": true
     },
     {
       "color": [
@@ -2711,7 +2702,225 @@
       "gametypes": [
         "basic",
         "advanced"
-      ]
+      ],
+      "blendmode": "rgba_mult",
+      "overlay": false
+    },
+    {
+      "color": [
+        0,
+        0,
+        0,
+        115
+      ],
+      "polygon": [
+        [
+          0,
+          180
+        ],
+        [
+          102,
+          179
+        ],
+        [
+          103,
+          187
+        ],
+        [
+          114,
+          186
+        ],
+        [
+          124,
+          160
+        ],
+        [
+          133,
+          138
+        ],
+        [
+          146,
+          118
+        ],
+        [
+          162,
+          98
+        ],
+        [
+          177,
+          84
+        ],
+        [
+          189,
+          78
+        ],
+        [
+          215,
+          66
+        ],
+        [
+          239,
+          60
+        ],
+        [
+          261,
+          59
+        ],
+        [
+          276,
+          61
+        ],
+        [
+          365,
+          61
+        ],
+        [
+          461,
+          57
+        ],
+        [
+          463,
+          3
+        ],
+        [
+          -2,
+          2
+        ]
+      ],
+      "blendmode": "rgba_mult",
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "overlay": false
+    },
+    {
+      "color": [
+        255,
+        255,
+        255,
+        50
+      ],
+      "polygon": [
+        [
+          369,
+          236
+        ],
+        [
+          370,
+          255
+        ],
+        [
+          375,
+          255
+        ],
+        [
+          375,
+          258
+        ],
+        [
+          381,
+          258
+        ],
+        [
+          381,
+          260
+        ],
+        [
+          388,
+          261
+        ],
+        [
+          438,
+          235
+        ],
+        [
+          537,
+          186
+        ],
+        [
+          537,
+          152
+        ]
+      ],
+      "blendmode": "add",
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "overlay": false
+    },
+    {
+      "color": [
+        255,
+        255,
+        255,
+        50
+      ],
+      "polygon": [
+        [
+          391,
+          267
+        ],
+        [
+          397,
+          267
+        ],
+        [
+          397,
+          294
+        ],
+        [
+          537,
+          225
+        ],
+        [
+          537,
+          193
+        ],
+        [
+          391,
+          264
+        ]
+      ],
+      "blendmode": "add",
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "overlay": false
+    },
+    {
+      "color": [
+        255,
+        255,
+        255,
+        50
+      ],
+      "polygon": [
+        [
+          397,
+          300
+        ],
+        [
+          397,
+          337
+        ],
+        [
+          537,
+          268
+        ],
+        [
+          537,
+          231
+        ]
+      ],
+      "blendmode": "rgb_add",
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "overlay": false
     }
   ],
   "startups": {
@@ -2737,20 +2946,20 @@
       {
         "popspots": {
           "left": [
-            64,
-            237
+            78,
+            249
           ],
           "right": [
-            152,
-            238
+            165,
+            249
           ],
           "up": [
-            110,
-            216
+            124,
+            220
           ],
           "down": [
-            109,
-            273
+            123,
+            278
           ]
         },
         "assigned": [
@@ -2781,20 +2990,20 @@
       {
         "popspots": {
           "left": [
-            43,
-            89
+            74,
+            103
           ],
           "right": [
-            125,
-            87
+            161,
+            103
           ],
           "up": [
-            89,
-            67
+            117,
+            79
           ],
           "down": [
-            87,
-            124
+            115,
+            137
           ]
         },
         "assigned": [
@@ -2869,20 +3078,20 @@
       {
         "popspots": {
           "left": [
-            473,
-            292
+            492,
+            302
           ],
           "right": [
-            560,
-            292
+            566,
+            306
           ],
           "up": [
-            518,
-            270
+            532,
+            275
           ],
           "down": [
-            514,
-            332
+            532,
+            335
           ]
         },
         "assigned": [
@@ -2914,10 +3123,10 @@
   },
   "score": {
     "ol": {
-      "file": "resources/sets/street/OL-score.png",
+      "file": "resources/sets/cantina/score.png",
       "position": [
-        10.220997375328059,
-        398.4948031496063
+        0.3756285732712995,
+        -0.9701374411085855
       ]
     },
     "player1": {
@@ -3052,9 +3261,9 @@
     ],
     [
       285,
-      78,
+      70,
       2,
-      2
+      11
     ],
     [
       372,
@@ -3115,6 +3324,48 @@
       -8,
       67,
       337
+    ],
+    [
+      0,
+      36,
+      33,
+      64
+    ],
+    [
+      0,
+      99,
+      15,
+      11
+    ],
+    [
+      383,
+      36,
+      55,
+      12
+    ],
+    [
+      439,
+      36,
+      26,
+      47
+    ],
+    [
+      449,
+      83,
+      16,
+      10
+    ],
+    [
+      287,
+      70,
+      12,
+      3
+    ],
+    [
+      0,
+      304,
+      16,
+      7
     ]
   ],
   "walls": [
@@ -3201,6 +3452,82 @@
         223,
         220
       ]
+    ],
+    [
+      [
+        258,
+        234
+      ],
+      [
+        225,
+        219
+      ],
+      [
+        225,
+        219
+      ],
+      [
+        258,
+        219
+      ]
+    ],
+    [
+      [
+        258,
+        230
+      ],
+      [
+        291,
+        230
+      ],
+      [
+        291,
+        250
+      ],
+      [
+        258,
+        234
+      ]
+    ],
+    [
+      [
+        290,
+        247
+      ],
+      [
+        319,
+        247
+      ],
+      [
+        319,
+        264
+      ],
+      [
+        290,
+        250
+      ]
+    ],
+    [
+      [
+        32,
+        60
+      ],
+      [
+        45,
+        60
+      ],
+      [
+        69,
+        44
+      ],
+      [
+        69,
+        35
+      ],
+      [
+        32,
+        35
+      ]
     ]
   ],
   "interactions": [
@@ -3210,7 +3537,7 @@
         "advanced"
       ],
       "play_once": true,
-      "action": "startup",
+      "action": "poker",
       "id": "startup-2-left",
       "busy": true,
       "lockable": true,
@@ -3218,18 +3545,18 @@
       "insound": null,
       "outsound": null,
       "zone": [
-        34,
-        75,
+        62,
+        90,
         25,
         25
       ],
       "target": [
-        46.981025564966366,
-        88.0756908525559
+        74.67903613757939,
+        103.10770653676056
       ],
       "attraction": [
-        29,
-        69,
+        57,
+        84,
         23,
         40
       ],
@@ -3244,7 +3571,7 @@
         "advanced"
       ],
       "play_once": true,
-      "action": "startup",
+      "action": "poker",
       "id": "startup-2-up",
       "busy": true,
       "lockable": true,
@@ -3252,18 +3579,18 @@
       "insound": null,
       "outsound": null,
       "zone": [
-        76,
-        55,
+        105,
+        67,
         25,
         25
       ],
       "target": [
-        88.5898182350418,
-        67.87209592082809
+        117.95935025086419,
+        79.03495266487707
       ],
       "attraction": [
-        68,
-        55,
+        97,
+        67,
         46,
         16
       ],
@@ -3278,7 +3605,7 @@
         "advanced"
       ],
       "play_once": true,
-      "action": "startup",
+      "action": "poker",
       "id": "startup-2-right",
       "busy": true,
       "lockable": true,
@@ -3286,18 +3613,18 @@
       "insound": null,
       "outsound": null,
       "zone": [
-        115,
-        74,
+        149,
+        90,
         25,
         25
       ],
       "target": [
-        127.90839367446009,
-        87.45108615328576
+        161.0563554133755,
+        103.38802065004536
       ],
       "attraction": [
-        115,
-        70,
+        149,
+        86,
         39,
         32
       ],
@@ -3312,7 +3639,7 @@
         "advanced"
       ],
       "play_once": true,
-      "action": "startup",
+      "action": "poker",
       "id": "startup-2-down",
       "busy": true,
       "lockable": true,
@@ -3320,18 +3647,18 @@
       "insound": null,
       "outsound": null,
       "zone": [
-        75,
-        111,
+        103,
+        125,
         25,
         25
       ],
       "target": [
-        87.7570119693483,
-        123.23023496350665
+        115.42297331492242,
+        137.08345524613273
       ],
       "attraction": [
-        71,
-        113,
+        99,
+        127,
         37,
         30
       ],
@@ -3346,7 +3673,7 @@
         "advanced"
       ],
       "play_once": true,
-      "action": "startup",
+      "action": "poker",
       "id": "startup-1-up",
       "busy": true,
       "lockable": true,
@@ -3354,18 +3681,18 @@
       "insound": null,
       "outsound": null,
       "zone": [
-        99,
-        204,
+        112,
+        207,
         25,
         25
       ],
       "target": [
-        111.89368691040019,
-        217.61250092721485
+        124.82739242347577,
+        220.8409423398544
       ],
       "attraction": [
-        91,
-        196,
+        104,
+        199,
         42,
         24
       ],
@@ -3380,7 +3707,7 @@
         "advanced"
       ],
       "play_once": true,
-      "action": "startup",
+      "action": "poker",
       "id": "startup-1-right",
       "busy": true,
       "lockable": true,
@@ -3388,18 +3715,18 @@
       "insound": null,
       "outsound": null,
       "zone": [
-        139,
-        224,
+        152,
+        235,
         25,
         25
       ],
       "target": [
-        152.10394561752773,
-        238.1326141576568
+        165.31526677816186,
+        249.01070137424924
       ],
       "attraction": [
-        148,
-        220,
+        161,
+        231,
         29,
         33
       ],
@@ -3414,7 +3741,7 @@
         "advanced"
       ],
       "play_once": true,
-      "action": "startup",
+      "action": "poker",
       "id": "startup-1-left",
       "busy": true,
       "lockable": true,
@@ -3422,18 +3749,18 @@
       "insound": null,
       "outsound": null,
       "zone": [
-        53,
-        223,
+        67,
+        236,
         25,
         25
       ],
       "target": [
-        65.17973991387294,
-        236.8834047591165
+        79.3395180687897,
+        249.57132960081884
       ],
       "attraction": [
-        45,
-        217,
+        59,
+        230,
         35,
         39
       ],
@@ -3448,7 +3775,7 @@
         "advanced"
       ],
       "play_once": true,
-      "action": "startup",
+      "action": "poker",
       "id": "startup-1-down",
       "busy": true,
       "lockable": true,
@@ -3456,18 +3783,18 @@
       "insound": null,
       "outsound": null,
       "zone": [
-        97,
-        258,
+        111,
+        263,
         25,
         25
       ],
       "target": [
-        109.245943548912,
-        273.2871582686075
+        123.85164371410362,
+        278.6333820984531
       ],
       "attraction": [
-        92,
-        272,
+        106,
+        277,
         38,
         20
       ],
@@ -3482,7 +3809,7 @@
         "advanced"
       ],
       "play_once": true,
-      "action": "startup",
+      "action": "poker",
       "id": "startup-3-up",
       "busy": true,
       "lockable": true,
@@ -3496,8 +3823,8 @@
         25
       ],
       "target": [
-        358.6882689514342,
-        169.99216983361933
+        358,
+        169
       ],
       "attraction": [
         341,
@@ -3516,7 +3843,7 @@
         "advanced"
       ],
       "play_once": true,
-      "action": "startup",
+      "action": "poker",
       "id": "startup-3-right",
       "busy": true,
       "lockable": true,
@@ -3530,8 +3857,8 @@
         25
       ],
       "target": [
-        398.809099901088,
-        191.16221562809102
+        398,
+        191
       ],
       "attraction": [
         397,
@@ -3550,7 +3877,7 @@
         "advanced"
       ],
       "play_once": false,
-      "action": "startup",
+      "action": "poker",
       "id": "startup-3-down",
       "busy": true,
       "lockable": true,
@@ -3564,8 +3891,8 @@
         25
       ],
       "target": [
-        358.12067260138474,
-        224.93768545994067
+        358,
+        224
       ],
       "attraction": [
         342,
@@ -3584,7 +3911,7 @@
         "advanced"
       ],
       "play_once": true,
-      "action": "startup",
+      "action": "poker",
       "id": "startup-3-left",
       "busy": true,
       "lockable": true,
@@ -3598,8 +3925,8 @@
         25
       ],
       "target": [
-        311.77261293425886,
-        189.61396463929572
+        311,
+        189
       ],
       "attraction": [
         288,
@@ -3626,18 +3953,18 @@
       "insound": null,
       "outsound": null,
       "zone": [
-        505,
-        257,
+        520,
+        261,
         25,
         25
       ],
       "target": [
-        518.0843702779334,
-        270.91204459298393
+        533.7924397585988,
+        275.1951034897994
       ],
       "attraction": [
-        492,
-        246,
+        507,
+        250,
         51,
         26
       ],
@@ -3660,18 +3987,18 @@
       "insound": null,
       "outsound": null,
       "zone": [
-        548,
-        278,
+        554,
+        293,
         23,
         25
       ],
       "target": [
-        560.0508946512031,
-        291.38386650930283
+        566.4636230640582,
+        306.5121256453139
       ],
       "attraction": [
-        558,
-        271,
+        564,
+        286,
         22,
         37
       ],
@@ -3694,18 +4021,18 @@
       "insound": null,
       "outsound": null,
       "zone": [
-        502,
-        319,
+        520,
+        323,
         25,
         25
       ],
       "target": [
-        514.8348696030761,
-        331.61667570354746
+        532,
+        335
       ],
       "attraction": [
-        490,
-        325,
+        508,
+        329,
         50,
         26
       ],
@@ -3728,18 +4055,18 @@
       "insound": null,
       "outsound": null,
       "zone": [
-        458,
-        278,
+        479,
+        288,
         25,
         26
       ],
       "target": [
-        471.53546603721134,
-        292.5338393986603
+        492,
+        302
       ],
       "attraction": [
-        445,
-        275,
+        466,
+        285,
         35,
         34
       ],
@@ -3762,18 +4089,18 @@
       "insound": null,
       "outsound": null,
       "zone": [
-        516,
-        112,
-        45,
-        129
+        534,
+        130,
+        31,
+        100
       ],
       "target": [
-        538,
-        176
+        553,
+        null
       ],
       "attraction": [
-        473,
-        112,
+        512,
+        121,
         45,
         129
       ],
@@ -3980,16 +4307,6 @@
         "advanced"
       ],
       "position": [
-        15,
-        56
-      ]
-    },
-    {
-      "gametypes": [
-        "basic",
-        "advanced"
-      ],
-      "position": [
         34,
         209
       ]
@@ -4103,12 +4420,86 @@
         14,
         175
       ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "position": [
+        55,
+        69
+      ]
     }
   ],
-  "stairs": [],
+  "stairs": [
+    {
+      "inclination": 0.5,
+      "polygon": [
+        [
+          220,
+          216
+        ],
+        [
+          221,
+          317
+        ],
+        [
+          320,
+          365
+        ],
+        [
+          318,
+          267
+        ]
+      ]
+    },
+    {
+      "inclination": 0.5,
+      "polygon": [
+        [
+          179,
+          111
+        ],
+        [
+          179,
+          191
+        ],
+        [
+          204,
+          191
+        ],
+        [
+          204,
+          134
+        ]
+      ]
+    },
+    {
+      "inclination": -0.5,
+      "polygon": [
+        [
+          462,
+          112
+        ],
+        [
+          438,
+          135
+        ],
+        [
+          438,
+          256
+        ],
+        [
+          463,
+          272
+        ]
+      ]
+    }
+  ],
   "backgrounds": [
     {
-      "file": "resources/sets/cantina/cantina.png",
+      "file": "resources/sets/cantina/ul.png",
       "position": [
         0,
         0
@@ -4117,429 +4508,6 @@
     }
   ],
   "targets": [
-    {
-      "gametypes": [
-        "basic",
-        "advanced"
-      ],
-      "origin": [
-        1,
-        265,
-        76,
-        49
-      ],
-      "weight": 3,
-      "destinations": [
-        [
-          86,
-          277,
-          120,
-          28
-        ],
-        [
-          11,
-          45,
-          37,
-          210
-        ]
-      ]
-    },
-    {
-      "gametypes": [
-        "basic",
-        "advanced"
-      ],
-      "origin": [
-        0,
-        195,
-        73,
-        22
-      ],
-      "weight": 3,
-      "destinations": [
-        [
-          83,
-          200,
-          126,
-          12
-        ],
-        [
-          13,
-          46,
-          36,
-          138
-        ]
-      ]
-    },
-    {
-      "gametypes": [
-        "basic",
-        "advanced"
-      ],
-      "origin": [
-        0,
-        218,
-        75,
-        46
-      ],
-      "weight": 3,
-      "destinations": [
-        [
-          7,
-          119,
-          82,
-          91
-        ],
-        [
-          15,
-          48,
-          33,
-          63
-        ],
-        [
-          4,
-          270,
-          67,
-          32
-        ]
-      ]
-    },
-    {
-      "gametypes": [
-        "basic",
-        "advanced"
-      ],
-      "origin": [
-        138,
-        197,
-        74,
-        20
-      ],
-      "weight": 3,
-      "destinations": [
-        [
-          155,
-          226,
-          49,
-          77
-        ],
-        [
-          18,
-          203,
-          101,
-          6
-        ],
-        [
-          130,
-          198,
-          85,
-          19
-        ]
-      ]
-    },
-    {
-      "gametypes": [
-        "basic",
-        "advanced"
-      ],
-      "origin": [
-        137,
-        217,
-        78,
-        62
-      ],
-      "weight": 3,
-      "destinations": [
-        [
-          138,
-          198,
-          71,
-          15
-        ],
-        [
-          138,
-          284,
-          74,
-          20
-        ]
-      ]
-    },
-    {
-      "gametypes": [
-        "basic",
-        "advanced"
-      ],
-      "origin": [
-        136,
-        278,
-        79,
-        31
-      ],
-      "weight": 3,
-      "destinations": [
-        [
-          154,
-          221,
-          48,
-          50
-        ],
-        [
-          11,
-          275,
-          120,
-          28
-        ]
-      ]
-    },
-    {
-      "gametypes": [
-        "basic",
-        "advanced"
-      ],
-      "origin": [
-        79,
-        269,
-        56,
-        39
-      ],
-      "weight": 3,
-      "destinations": [
-        [
-          147,
-          281,
-          53,
-          17
-        ],
-        [
-          11,
-          279,
-          61,
-          17
-        ]
-      ]
-    },
-    {
-      "gametypes": [
-        "basic",
-        "advanced"
-      ],
-      "origin": [
-        -6,
-        116,
-        104,
-        77
-      ],
-      "weight": 3,
-      "destinations": [
-        [
-          103,
-          125,
-          68,
-          54
-        ],
-        [
-          5,
-          39,
-          47,
-          67
-        ]
-      ]
-    },
-    {
-      "gametypes": [
-        "basic",
-        "advanced"
-      ],
-      "origin": [
-        2,
-        36,
-        55,
-        78
-      ],
-      "weight": 3,
-      "destinations": [
-        [
-          9,
-          119,
-          67,
-          57
-        ],
-        [
-          66,
-          38,
-          103,
-          24
-        ]
-      ]
-    },
-    {
-      "gametypes": [
-        "basic",
-        "advanced"
-      ],
-      "origin": [
-        121,
-        68,
-        52,
-        54
-      ],
-      "weight": 3,
-      "destinations": [
-        [
-          75,
-          40,
-          89,
-          17
-        ],
-        [
-          109,
-          130,
-          58,
-          40
-        ]
-      ]
-    },
-    {
-      "gametypes": [
-        "basic",
-        "advanced"
-      ],
-      "origin": [
-        99,
-        116,
-        77,
-        72
-      ],
-      "weight": 3,
-      "destinations": [
-        [
-          128,
-          43,
-          35,
-          67
-        ],
-        [
-          11,
-          128,
-          81,
-          42
-        ]
-      ]
-    },
-    {
-      "gametypes": [
-        "basic",
-        "advanced"
-      ],
-      "origin": [
-        57,
-        37,
-        117,
-        27
-      ],
-      "weight": 3,
-      "destinations": [
-        [
-          11,
-          44,
-          36,
-          42
-        ],
-        [
-          128,
-          71,
-          37,
-          47
-        ],
-        [
-          180,
-          34,
-          277,
-          33
-        ]
-      ]
-    },
-    {
-      "gametypes": [
-        "basic",
-        "advanced"
-      ],
-      "origin": [
-        182,
-        36,
-        36,
-        28
-      ],
-      "weight": 3,
-      "destinations": [
-        [
-          9,
-          39,
-          163,
-          23
-        ],
-        [
-          221,
-          37,
-          235,
-          23
-        ]
-      ]
-    },
-    {
-      "gametypes": [
-        "basic",
-        "advanced"
-      ],
-      "origin": [
-        272,
-        38,
-        36,
-        28
-      ],
-      "weight": 3,
-      "destinations": [
-        [
-          2,
-          36,
-          266,
-          29
-        ],
-        [
-          313,
-          37,
-          141,
-          26
-        ]
-      ]
-    },
-    {
-      "gametypes": [
-        "basic",
-        "advanced"
-      ],
-      "origin": [
-        364,
-        41,
-        21,
-        20
-      ],
-      "weight": 3,
-      "destinations": [
-        [
-          397,
-          42,
-          53,
-          18
-        ],
-        [
-          4,
-          37,
-          351,
-          27
-        ]
-      ]
-    },
     {
       "gametypes": [
         "basic",
@@ -4588,36 +4556,9 @@
         ],
         [
           395,
-          38,
-          56,
-          26
-        ]
-      ]
-    },
-    {
-      "gametypes": [
-        "basic",
-        "advanced"
-      ],
-      "origin": [
-        388,
-        37,
-        62,
-        33
-      ],
-      "weight": 3,
-      "destinations": [
-        [
-          6,
-          38,
-          377,
-          29
-        ],
-        [
-          389,
-          78,
-          44,
-          105
+          51,
+          39,
+          19
         ]
       ]
     },
@@ -4770,10 +4711,10 @@
       "weight": 3,
       "destinations": [
         [
-          392,
-          38,
+          388,
+          51,
           43,
-          95
+          81
         ],
         [
           388,
@@ -5058,6 +4999,579 @@
           17
         ]
       ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "origin": [
+        94,
+        266,
+        57,
+        65
+      ],
+      "weight": 3,
+      "destinations": [
+        [
+          155,
+          266,
+          51,
+          30
+        ],
+        [
+          5,
+          261,
+          83,
+          43
+        ]
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "origin": [
+        4,
+        199,
+        81,
+        61
+      ],
+      "weight": 3,
+      "destinations": [
+        [
+          5,
+          114,
+          78,
+          63
+        ],
+        [
+          45,
+          67,
+          36,
+          42
+        ],
+        [
+          9,
+          266,
+          73,
+          32
+        ]
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "origin": [
+        1,
+        196,
+        83,
+        24
+      ],
+      "weight": 3,
+      "destinations": [
+        [
+          90,
+          199,
+          118,
+          15
+        ],
+        [
+          9,
+          227,
+          72,
+          58
+        ],
+        [
+          12,
+          124,
+          65,
+          48
+        ],
+        [
+          47,
+          66,
+          32,
+          36
+        ]
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "origin": [
+        86,
+        194,
+        65,
+        36
+      ],
+      "weight": 3,
+      "destinations": [
+        [
+          153,
+          197,
+          56,
+          20
+        ],
+        [
+          3,
+          195,
+          81,
+          25
+        ]
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "origin": [
+        151,
+        192,
+        67,
+        32
+      ],
+      "weight": 3,
+      "destinations": [
+        [
+          9,
+          200,
+          137,
+          13
+        ],
+        [
+          161,
+          230,
+          50,
+          60
+        ]
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "origin": [
+        149,
+        224,
+        69,
+        36
+      ],
+      "weight": 3,
+      "destinations": [
+        [
+          154,
+          197,
+          56,
+          22
+        ],
+        [
+          160,
+          266,
+          49,
+          23
+        ]
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "origin": [
+        149,
+        260,
+        68,
+        52
+      ],
+      "weight": 3,
+      "destinations": [
+        [
+          12,
+          271,
+          130,
+          23
+        ],
+        [
+          161,
+          204,
+          47,
+          48
+        ]
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "origin": [
+        93,
+        269,
+        56,
+        41
+      ],
+      "weight": 3,
+      "destinations": [
+        [
+          162,
+          274,
+          46,
+          25
+        ],
+        [
+          11,
+          266,
+          73,
+          24
+        ]
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "origin": [
+        3,
+        260,
+        87,
+        50
+      ],
+      "weight": 3,
+      "destinations": [
+        [
+          92,
+          269,
+          52,
+          35
+        ],
+        [
+          7,
+          198,
+          72,
+          58
+        ],
+        [
+          10,
+          117,
+          70,
+          64
+        ],
+        [
+          45,
+          68,
+          36,
+          40
+        ]
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "origin": [
+        -4,
+        111,
+        103,
+        81
+      ],
+      "weight": 3,
+      "destinations": [
+        [
+          105,
+          132,
+          66,
+          44
+        ],
+        [
+          7,
+          200,
+          74,
+          93
+        ]
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "origin": [
+        40,
+        114,
+        46,
+        75
+      ],
+      "weight": 3,
+      "destinations": [
+        [
+          46,
+          67,
+          33,
+          43
+        ],
+        [
+          106,
+          137,
+          66,
+          40
+        ]
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "origin": [
+        85,
+        131,
+        89,
+        58
+      ],
+      "weight": 3,
+      "destinations": [
+        [
+          1,
+          129,
+          80,
+          58
+        ]
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "origin": [
+        146,
+        130,
+        29,
+        59
+      ],
+      "weight": 3,
+      "destinations": [
+        [
+          86,
+          134,
+          59,
+          54
+        ],
+        [
+          153,
+          35,
+          24,
+          93
+        ]
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "origin": [
+        32,
+        84,
+        57,
+        45
+      ],
+      "weight": 3,
+      "destinations": [
+        [
+          14,
+          140,
+          62,
+          36
+        ],
+        [
+          95,
+          139,
+          63,
+          36
+        ],
+        [
+          43,
+          62,
+          39,
+          17
+        ]
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "origin": [
+        30,
+        24,
+        60,
+        60
+      ],
+      "weight": 3,
+      "destinations": [
+        [
+          95,
+          38,
+          83,
+          38
+        ],
+        [
+          36,
+          87,
+          46,
+          94
+        ]
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "origin": [
+        89,
+        24,
+        60,
+        67
+      ],
+      "weight": 3,
+      "destinations": [
+        [
+          66,
+          49,
+          21,
+          16
+        ],
+        [
+          43,
+          72,
+          43,
+          16
+        ],
+        [
+          149,
+          34,
+          28,
+          52
+        ],
+        [
+          181,
+          38,
+          194,
+          22
+        ]
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "origin": [
+        149,
+        24,
+        40,
+        35
+      ],
+      "weight": 3,
+      "destinations": [
+        [
+          194,
+          36,
+          179,
+          18
+        ],
+        [
+          384,
+          53,
+          43,
+          11
+        ],
+        [
+          66,
+          50,
+          79,
+          21
+        ],
+        [
+          151,
+          65,
+          22,
+          117
+        ]
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "origin": [
+        149,
+        60,
+        37,
+        21
+      ],
+      "weight": 3,
+      "destinations": [
+        [
+          193,
+          39,
+          69,
+          14
+        ],
+        [
+          92,
+          38,
+          55,
+          33
+        ],
+        [
+          153,
+          86,
+          22,
+          98
+        ]
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "origin": [
+        144,
+        81,
+        34,
+        51
+      ],
+      "weight": 3,
+      "destinations": [
+        [
+          121,
+          40,
+          56,
+          34
+        ],
+        [
+          130,
+          133,
+          43,
+          55
+        ]
+      ]
     }
   ],
   "npcs": [
@@ -5209,12 +5723,62 @@
   ],
   "overlays": [
     {
-      "file": "resources/sets/cantina/arcanes.png",
+      "file": "resources/sets/cantina/arcades.png",
       "position": [
-        194,
+        190,
         0
       ],
-      "y": 82,
+      "y": 78,
+      "blendmode": "normal",
+      "type": "props"
+    },
+    {
+      "file": "resources/sets/cantina/estrade.png",
+      "position": [
+        0,
+        165
+      ],
+      "y": 186,
+      "blendmode": "normal",
+      "type": "props"
+    },
+    {
+      "file": "resources/sets/cantina/estrade-1.png",
+      "position": [
+        291,
+        230
+      ],
+      "y": 249,
+      "blendmode": "normal",
+      "type": "props"
+    },
+    {
+      "file": "resources/sets/cantina/estrade-2.png",
+      "position": [
+        259,
+        215
+      ],
+      "y": 231,
+      "blendmode": "normal",
+      "type": "props"
+    },
+    {
+      "file": "resources/sets/cantina/estrade-3.png",
+      "position": [
+        234,
+        201
+      ],
+      "y": 223,
+      "blendmode": "normal",
+      "type": "props"
+    },
+    {
+      "file": "resources/sets/cantina/light-2.png",
+      "position": [
+        367,
+        148
+      ],
+      "y": -22,
       "blendmode": "normal",
       "type": "props"
     }
@@ -5275,21 +5839,21 @@
         "advanced"
       ],
       "visible_at_dispatch": true,
-      "file": "resources/props/poker-droite-bas.png",
+      "file": "resources/sets/cantina/table-r.png",
       "blendmode": "normal",
       "center": [
         0,
-        18
+        15
       ],
       "position": [
-        485,
-        285
+        505,
+        292
       ],
       "box": [
-        2,
+        9,
         0,
-        58,
-        29
+        35,
+        27
       ]
     },
     {
@@ -5298,38 +5862,15 @@
         "advanced"
       ],
       "visible_at_dispatch": true,
-      "file": "resources/props/poker-droite-haut.png",
+      "file": "resources/sets/cantina/table-central.png",
       "blendmode": "normal",
       "center": [
         0,
-        15
+        17
       ],
       "position": [
-        326,
-        182
-      ],
-      "box": [
-        2,
-        0,
-        58,
-        28
-      ]
-    },
-    {
-      "gametypes": [
-        "basic",
-        "advanced"
-      ],
-      "visible_at_dispatch": true,
-      "file": "resources/props/poker-gauche-bas.png",
-      "blendmode": "normal",
-      "center": [
-        0,
-        15
-      ],
-      "position": [
-        57,
-        79
+        328,
+        177
       ],
       "box": [
         2,
@@ -5344,15 +5885,38 @@
         "advanced"
       ],
       "visible_at_dispatch": true,
-      "file": "resources/props/poker-gauche-haut.png",
+      "file": "resources/sets/cantina/table-hl.png",
       "blendmode": "normal",
       "center": [
         0,
         15
       ],
       "position": [
-        78,
-        230
+        87,
+        91
+      ],
+      "box": [
+        2,
+        0,
+        58,
+        28
+      ]
+    },
+    {
+      "gametypes": [
+        "basic",
+        "advanced"
+      ],
+      "visible_at_dispatch": true,
+      "file": "resources/sets/cantina/table-bl.png",
+      "blendmode": "normal",
+      "center": [
+        0,
+        15
+      ],
+      "position": [
+        93,
+        232
       ],
       "box": [
         2,

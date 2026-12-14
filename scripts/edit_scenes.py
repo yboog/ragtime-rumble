@@ -33,9 +33,18 @@ for file in files:
     #     overlay['blendmode'] = 'normal'
     # for overlay in data['vfx']:
     #     overlay['blendmode'] = 'normal'
-    for stair in data['stairs']:
-        print(stair)
-        continue
-
+    # for stair in data['stairs']:
+    #     stair['polygon'] = [
+    #         [stair['zone'][0], stair['zone'][1]],
+    #         [stair['zone'][0], stair['zone'][1] + stair['zone'][3]],
+    #         [stair['zone'][0] + stair['zone'][2], stair['zone'][1] + stair['zone'][3]],
+    #         [stair['zone'][0] + stair['zone'][2], stair['zone'][1]]]
+    #     print(stair)
+    # for stair in data['stairs']:
+    #     del stair['zone']
+    # for shadow_zone in data['shadow_zones']:
+    #     shadow_zone['blendmode'] = 'rgba_mult'
+    for shadow_zone in data['shadow_zones']:
+        shadow_zone['overlay'] = True
     with open(file, 'w') as f:
         json.dump(data, f, indent=2)

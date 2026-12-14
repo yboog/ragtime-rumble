@@ -295,3 +295,15 @@ class PixoImage:
     def refresh(self):
         self._reference_exists = None
         self._file_modified = None
+
+
+def conform_data(data):
+    animations = list(EMPTY_ANIMDATA[data['data']['type']]['animations'].keys())
+    if data['animation'] not in animations:
+        data['animation'] = animations[0]
+        data['index'] = 0
+    animations_data = {
+        a: data['data']['animations'].get(a, {'images': [], 'exposures': []})
+        for a in animations}
+    data['data']['animations'] = animations_data
+    return data

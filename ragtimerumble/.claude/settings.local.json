@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs -I {} sh -c 'file \"{}\"')",
+      "Bash(python3 *)"
+    ]
+  }
+}

@@ -199,29 +199,29 @@ class Pixaloon(QtWidgets.QMainWindow):
 
     def import_overlay(self):
         document = self.current_canvas().document
-        filepath, _ = QtWidgets.QFileDialog.getOpenFileName(
+        filepaths, _ = QtWidgets.QFileDialog.getOpenFileNames(
             self, 'Import overlay',
             document.gameroot, '*.png')
-        if not filepath:
+        if not filepaths:
             return
+        for filepath in filepaths:
+            if not filepath.replace('\\', '/').startswith(document.gameroot):
+                n = self.current_canvas().document.data['name']
+                scene_folder = f'{document.gameroot}/resources/sets/{n}'
+                os.makedirs(scene_folder, exist_ok=True)
+                dst = f'{scene_folder}/{os.path.basename(filepath)}'
+                shutil.copy(filepath, dst)
+                filepath = relative_normpath(dst, document)
+                print(filepath)
+            else:
+                filepath = relative_normpath(filepath, document)
 
-        if not filepath.replace('\\', '/').startswith(document.gameroot):
-            n = self.current_canvas().document.data['name']
-            scene_folder = f'{document.gameroot}/resources/sets/{n}'
-            os.makedirs(scene_folder, exist_ok=True)
-            dst = f'{scene_folder}/{os.path.basename(filepath)}'
-            shutil.copy(filepath, dst)
-            filepath = relative_normpath(dst, document)
-            print(filepath)
-        else:
-            filepath = relative_normpath(filepath, document)
-
-        image = QtGui.QImage(filepath)
-        document.data['overlays'].append({
-            "file": filepath,
-            "position": [0, 0],
-            "y": image.height(),
-            "blendmode": "normal"})
+            image = QtGui.QImage(filepath)
+            document.data['overlays'].append({
+                "file": filepath,
+                "position": [0, 0],
+                "y": image.height(),
+                "blendmode": "normal"})
         document.update_qimages()
         document.edited.emit()
 

@@ -33,6 +33,8 @@ class ShadowTool(NavigationTool):
         data = {
             'color': (0, 0, 0, 100),
             'polygon': self.new_shape_data,
+            'blendmode': 'normal',
+            'overlay': True,
             'gametypes': self.document.gametypes_display_filters}
         self.document.data['shadow_zones'].append(data)
         self.document.edited.emit()

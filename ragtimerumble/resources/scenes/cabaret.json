@@ -1,5 +1,5 @@
 {
-  "character_number": 10,
+  "character_number": 25,
   "name": "Cabaret",
   "musics": [
     "resources/sounds/ragtime_1_MA_BrunoFreitas_OldWestSaloon_HonkyTonk.ogg"
@@ -1480,6 +1480,78 @@
           50,
           255
         ]
+      },
+      {
+        "type": "item",
+        "data": [
+          447,
+          147
+        ],
+        "image": "candle-deco-2.png"
+      },
+      {
+        "type": "item",
+        "data": [
+          206,
+          109
+        ],
+        "image": "post-it-2.png"
+      },
+      {
+        "type": "item",
+        "data": [
+          219,
+          107
+        ],
+        "image": "painting-7.png"
+      },
+      {
+        "type": "item",
+        "data": [
+          162,
+          121
+        ],
+        "image": "lantern-2.png"
+      },
+      {
+        "type": "item",
+        "data": [
+          422,
+          174
+        ],
+        "image": "mug-3.png"
+      },
+      {
+        "type": "item",
+        "data": [
+          430,
+          163
+        ],
+        "image": "mug-2.png"
+      },
+      {
+        "type": "item",
+        "data": [
+          418,
+          164
+        ],
+        "image": "mug-1.png"
+      },
+      {
+        "type": "item",
+        "data": [
+          248,
+          111
+        ],
+        "image": "post-it-3.png"
+      },
+      {
+        "type": "item",
+        "data": [
+          260,
+          114
+        ],
+        "image": "post-it-4.png"
       }
     ]
   },
@@ -2996,13 +3068,25 @@
   ],
   "stairs": [
     {
-      "zone": [
-        365,
-        96,
-        71,
-        85
-      ],
-      "inclination": -0.65
+      "inclination": -0.65,
+      "polygon": [
+        [
+          365,
+          96
+        ],
+        [
+          365,
+          181
+        ],
+        [
+          436,
+          181
+        ],
+        [
+          436,
+          96
+        ]
+      ]
     }
   ],
   "backgrounds": [
@@ -3772,186 +3856,6 @@
         ]
       ],
       "blendmode": "normal"
-    },
-    {
-      "type": "ghost",
-      "file": "resources/animdata/ghost.json",
-      "gametypes": [
-        "basic"
-      ],
-      "startposition": [
-        542,
-        63
-      ],
-      "direction": "right",
-      "blendmode": "normal",
-      "zone": [
-        0,
-        0,
-        640,
-        360
-      ],
-      "y": 10
-    },
-    {
-      "type": "chicken",
-      "file": "resources/animdata/chicken.json",
-      "gametypes": [
-        "basic",
-        "advanced"
-      ],
-      "startposition": [
-        263,
-        170
-      ],
-      "zone": [
-        263,
-        170,
-        50,
-        50
-      ],
-      "blendmode": "normal",
-      "run_radius": 50
-    },
-    {
-      "type": "chicken",
-      "file": "resources/animdata/chicken.json",
-      "gametypes": [
-        "basic",
-        "advanced"
-      ],
-      "startposition": [
-        360,
-        171
-      ],
-      "zone": [
-        360,
-        171,
-        50,
-        50
-      ],
-      "blendmode": "normal",
-      "run_radius": 50
-    },
-    {
-      "type": "chicken",
-      "file": "resources/animdata/chicken.json",
-      "gametypes": [
-        "basic",
-        "advanced"
-      ],
-      "startposition": [
-        240,
-        256
-      ],
-      "zone": [
-        240,
-        256,
-        50,
-        50
-      ],
-      "blendmode": "normal",
-      "run_radius": 50
-    },
-    {
-      "type": "chicken",
-      "file": "resources/animdata/chicken.json",
-      "gametypes": [
-        "basic",
-        "advanced"
-      ],
-      "startposition": [
-        411,
-        279
-      ],
-      "zone": [
-        411,
-        279,
-        50,
-        50
-      ],
-      "blendmode": "normal",
-      "run_radius": 50
-    },
-    {
-      "type": "ghost",
-      "file": "resources/animdata/ghost.json",
-      "gametypes": [
-        "basic",
-        "advanced"
-      ],
-      "startposition": [
-        193,
-        49
-      ],
-      "direction": "right",
-      "blendmode": "normal",
-      "zone": [
-        0,
-        0,
-        640,
-        360
-      ]
-    },
-    {
-      "type": "ghost",
-      "file": "resources/animdata/ghost.json",
-      "gametypes": [
-        "basic",
-        "advanced"
-      ],
-      "startposition": [
-        90,
-        104
-      ],
-      "direction": "right",
-      "blendmode": "normal",
-      "zone": [
-        0,
-        0,
-        640,
-        360
-      ]
-    },
-    {
-      "type": "ghost",
-      "file": "resources/animdata/ghost.json",
-      "gametypes": [
-        "basic",
-        "advanced"
-      ],
-      "startposition": [
-        35,
-        288
-      ],
-      "direction": "right",
-      "blendmode": "normal",
-      "zone": [
-        0,
-        0,
-        640,
-        360
-      ]
-    },
-    {
-      "type": "ghost",
-      "file": "resources/animdata/ghost.json",
-      "gametypes": [
-        "basic",
-        "advanced"
-      ],
-      "startposition": [
-        321,
-        239
-      ],
-      "direction": "right",
-      "blendmode": "normal",
-      "zone": [
-        0,
-        0,
-        640,
-        360
-      ]
     }
   ],
   "characters": [

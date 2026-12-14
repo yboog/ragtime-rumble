@@ -47,8 +47,6 @@ def scene_iterator(default_scene=None, loop_on_default_scene=False):
     shuffle(scene_filepaths)
     if default_scene and not loop_on_default_scene:
         scene_filepaths.insert(0, default_scene)
-    import pprint
-    pprint.pprint(scene_filepaths)
     return itertools.cycle(scene_filepaths)
 
 
@@ -313,7 +311,7 @@ class Scene:
         return next((
             stair['inclination']
             for stair in self.stairs
-            if point_in_rectangle(point, *stair['zone'])),
+            if box_hit_polygon([point[0], point[1], 1, 1], stair['polygon'])),
             0)
 
     def choice_destination_from(self, point):
@@ -345,8 +343,10 @@ class Scene:
             return True
         return any(path_cross_polygon(path, wall) for wall in self.walls)
 
-    def instersected_shadow_zone(self, box):
+    def instersected_shadow_zone(self, box, overlay=True):
         for shadow_zone in self.shadow_zones:
+            if shadow_zone['overlay'] != overlay:
+                continue
             if box_hit_polygon(box, shadow_zone['polygon']):
                 return shadow_zone
 

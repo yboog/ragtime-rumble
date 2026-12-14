@@ -81,35 +81,3 @@ class FenceTool(AbstractSquareTool):
 
             self.selection.clear()
             self.selection.changed.emit(self)
-
-class StairTool(AbstractSquareTool):
-    def mouseReleaseEvent(self, event):
-        return_conditions = (
-            self.toolmode.mode != ToolMode.CREATE or
-            not self.new_shape_data)
-        if return_conditions:
-            return
-        rect = start_end_to_rect_data(*self.new_shape_data)
-        data = {'zone': rect, 'inclination': 0.5}
-        self.document.data['stairs'].append(data)
-        self.selection.tool = Selection.STAIR
-        self.selection.data = len(self.document.data['stairs']) - 1
-        self.new_shape_data = None
-        self.document.edited.emit()
-        self.selection.changed.emit(self)
-        return super().mouseReleaseEvent(event)
-
-    def mouse_press_selection(self, event):
-        qpoint = self.document.viewportmapper.to_units_coords(event.pos())
-        qpoint = qpoint.toPoint()
-        # point = [int(v) for v in qpoint.toTuple()]
-        for i, stair in enumerate(self.document.data['stairs']):
-            rect = QtCore.QRect(*stair['zone'])
-            if rect.contains(qpoint):
-                self.selection.tool = Selection.STAIR
-                self.selection.data = i
-                self.selection.changed.emit(self)
-                return
-
-            self.selection.clear()
-            self.selection.changed.emit(self)

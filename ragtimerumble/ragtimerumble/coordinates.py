@@ -81,7 +81,8 @@ def path_cross_rect(path, rect):
 
 
 def norm(vector):
-    return [n / math.sqrt(vector[0]**2 + vector[1]**2) for n in vector]
+    return [
+        n / (math.sqrt(vector[0]**2 + vector[1]**2) or 0.0001) for n in vector]
 
 
 def offset_point(point, vector, distance):

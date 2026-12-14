@@ -12,7 +12,7 @@ class FileLineEdit(QtWidgets.QWidget):
         self.filters = filters
 
         self.file = QtWidgets.QLineEdit()
-        self.file.textEdited.connect(self.edited.emit)
+        self.file.textEdited.connect(lambda _: self.edited.emit())
         self.browse = QtWidgets.QPushButton('📁')
         self.browse.released.connect(self.call_browse)
 
@@ -26,7 +26,7 @@ class FileLineEdit(QtWidgets.QWidget):
             self, 'Open file', None, filter=self.filters)
         if filepath is None:
             return
-        self.file.setText(relative_normpath(filepath))
+        self.file.setText(relative_normpath(filepath, self.document))
         self.edited.emit()
 
     def set_document(self, document):
